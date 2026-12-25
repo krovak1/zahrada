@@ -2,7 +2,7 @@
 # Všechno jedním příkazem.
 #   ./vse.sh          nahraje změny a vydá verzi, číslo si zvýší samo
 #   ./vse.sh 1.1.0    totéž s vlastním číslem verze
-# GitHub pak sestaví deb, rpm i exe a dá je do Releases.
+# GitHub pak sestaví deb, rpm, exe i apk a dá je do Releases.
 set -euo pipefail
 cd "$(dirname "$0")"
 REPO=https://github.com/krovak1/zahrada.git
@@ -18,6 +18,24 @@ fi
 git add -A
 git diff --cached --quiet || git commit -q -m "Úpravy $(date +%Y-%m-%d)"
 if git ls-remote --exit-code origin main >/dev/null 2>&1; then git pull -q --rebase -X theirs origin main; fi
+
+# podpisový klíč pro APK: vznikne jednou, zůstane u tebe a na GitHub jde jen jako tajná hodnota
+KLIC="$HOME/.config/zahrada/podpis.p12"
+if command -v gh >/dev/null && gh auth status >/dev/null 2>&1; then
+  if [ ! -f "$KLIC" ] && command -v keytool >/dev/null; then
+    mkdir -p "$(dirname "$KLIC")"; chmod 700 "$(dirname "$KLIC")"
+    (umask 077; head -c 24 /dev/urandom | base64 | tr -dc 'A-Za-z0-9' > "$KLIC.heslo")
+    keytool -genkeypair -storetype PKCS12 -keystore "$KLIC" -storepass:file "$KLIC.heslo" -alias zahrada -keyalg RSA -keysize 2048 -validity 12000 -dname "CN=krovak1" >/dev/null 2>&1
+    chmod 600 "$KLIC"
+    echo "Podpisový klíč je v $KLIC, zálohuj si celou složku."
+  fi
+  if [ -f "$KLIC" ] && ! gh secret list -R krovak1/zahrada 2>/dev/null | grep -q PODPIS_HESLO; then
+    base64 -w0 "$KLIC" | gh secret set PODPIS_P12 -R krovak1/zahrada
+    gh secret set PODPIS_HESLO -R krovak1/zahrada < "$KLIC.heslo"
+  fi
+else
+  echo "APK bude mít jen dočasný podpis. Pro stálý: sudo dnf install gh java-latest-openjdk-headless && gh auth login"
+fi
 
 vydana() { git ls-remote --exit-code --tags origin "refs/tags/v$1" >/dev/null 2>&1; }
 TED=$(sed -n -E 's/^ *"version": "([^"]+)".*/\1/p' electron/package.json | head -1)
@@ -37,13 +55,13 @@ fi
 git push -u origin main
 git tag -f "v$VERZE" >/dev/null
 git push origin "v$VERZE"
-echo "Verze $VERZE odeslána. GitHub teď sestavuje deb, rpm a exe, trvá to asi 5 minut."
+echo "Verze $VERZE odeslána. GitHub teď sestavuje deb, rpm, exe a apk, trvá to asi 5 minut."
 
 # počkat, až se vydání objeví, a otevřít ho
 STRANKA="https://github.com/krovak1/zahrada/releases/tag/v$VERZE"
 command -v curl >/dev/null || { echo "$STRANKA"; exit 0; }
 for _ in $(seq 60); do
-  if curl -fsIL -o /dev/null "https://github.com/krovak1/zahrada/releases/download/v$VERZE/dum-na-louce-$VERZE-setup.exe" 2>/dev/null; then
+  if curl -fsIL -o /dev/null "https://github.com/krovak1/zahrada/releases/download/v$VERZE/dum-na-louce-$VERZE.apk" 2>/dev/null; then
     echo "Hotovo: $STRANKA"
     xdg-open "$STRANKA" >/dev/null 2>&1 || true
     exit 0

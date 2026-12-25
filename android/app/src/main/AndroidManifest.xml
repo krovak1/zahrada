@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-feature android:glEsVersion="0x00030000" android:required="true" />
+    <application android:label="Dům na louce" android:icon="@mipmap/ikona" android:theme="@style/Hra" android:largeHeap="true" android:hardwareAccelerated="true" android:allowBackup="true">
+        <activity android:name=".Hra" android:exported="true" android:launchMode="singleTask" android:screenOrientation="userLandscape"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|density|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

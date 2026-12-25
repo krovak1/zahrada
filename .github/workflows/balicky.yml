@@ -51,8 +51,58 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: windows, path: "electron/vystup/*-setup.exe\nwindows.png" }
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - name: Sestavit APK
+        working-directory: android
+        env:
+          P12: ${{ secrets.PODPIS_P12 }}
+          PODPIS_HESLO: ${{ secrets.PODPIS_HESLO }}
+        run: |
+          if [ -n "$P12" ]; then
+            export PODPIS_SOUBOR="$RUNNER_TEMP/podpis.p12"
+            echo "$P12" | base64 -d > "$PODPIS_SOUBOR"
+          else
+            echo "::warning::Chybí podpisový klíč, APK má dočasný podpis"
+          fi
+          gradle --no-daemon assembleRelease
+          V=$(node -p "require('../electron/package.json').version")
+          mkdir -p ../vystup
+          cp app/build/outputs/apk/release/app-release.apk ../vystup/dum-na-louce-$V.apk
+          ls -la ../vystup
+      - uses: actions/upload-artifact@v4
+        with: { name: android, path: vystup/*.apk, if-no-files-found: error }
+  android-zkouska:
+    needs: [android]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: android, path: vystup }
+      - name: Povolit KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash android/zkouska.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: android-zkouska, path: "android.png\nandroid.txt" }
   vydani:
-    needs: [linux, windows]
+    needs: [linux, windows, android]
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     steps:
@@ -60,7 +110,7 @@ jobs:
         with: { path: b, merge-multiple: true }
       - name: Vydat
         run: |
-          find b -name '*.deb' -o -name '*.rpm' -o -name '*-setup.exe' > soubory.txt
+          find b -name '*.deb' -o -name '*.rpm' -o -name '*-setup.exe' -o -name '*.apk' > soubory.txt
           cat soubory.txt
-          xargs gh release create "$GITHUB_REF_NAME" --title "Dům na louce ${GITHUB_REF_NAME#v}" --notes "Fedora: rpm. Ubuntu a Debian: deb. Windows: setup.exe." < soubory.txt
+          xargs gh release create "$GITHUB_REF_NAME" --title "Dům na louce ${GITHUB_REF_NAME#v}" --notes "Fedora: rpm. Ubuntu a Debian: deb. Windows: setup.exe. Android: apk." < soubory.txt
         env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }

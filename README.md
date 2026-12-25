@@ -41,13 +41,20 @@ Večer jdou lidé domů a slepice do kurníku.
 
 Světlo uvnitř je předpočítané v `assets/gi.bin`. Po přesunu zdí se samo nepřepočítá.
 
-## Balíčky deb, rpm a exe
+## Balíčky deb, rpm, exe a apk
 
 Hotové ke stažení jsou v [Releases](https://github.com/krovak1/zahrada/releases). Sestaví je GitHub sám po nahrání značky `v*`.
 
 - `./vse.sh` nahraje změny a vydá novou verzi, číslo si zvýší samo
 - `./vse.sh 1.1.0` totéž s vlastním číslem verze
 - Sestavení u sebe: `electron/sestav.sh` (deb, rpm) nebo `electron\sestav.bat` (exe), je potřeba Node.js
+- Android: složka `android` je projekt pro Android Studio, soubory hry si bere z kořene repozitáře
+
+## Telefon a tablet
+
+APK potřebuje Android 8 nebo novější. Levý palec chodí, pravý se rozhlíží, tlačítko Použít dělá totéž co E. Nahoře jde změnit kvalita.
+
+Podpisový klíč do repozitáře nepatří. `vse.sh` ho vytvoří v `~/.config/zahrada` a na GitHub ho uloží mezi tajné hodnoty (potřebuje `gh` a `keytool`). Bez něj má každé APK jiný dočasný podpis a před aktualizací je potřeba starou verzi odinstalovat.
 
 ## Zdroje
 

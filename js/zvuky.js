@@ -44,3 +44,5 @@ export const Z = {
   motor(on, p, v) { if (!ac) return; let s = this._m; if (!s) { if (!on) return; const B = ac.createBuffer(1, ac.sampleRate, ac.sampleRate), x = B.getChannelData(0), n = 14; for (let i = 0; i < x.length; i++) { const f = (i / x.length * n) % 1, k = Math.floor(i / x.length * n) % 2; x[i] = Math.exp(-f * 7) * (Math.sin(f * 34) * .8 + (N() * 2 - 1) * .3) * (k ? .8 : 1) + (N() - .5) * .03; } const b = ac.createBufferSource(), l = ac.createBiquadFilter(), g = ac.createGain(); b.buffer = B; b.loop = true; l.type = 'lowpass'; l.frequency.value = 520; g.gain.value = 0; b.connect(l).connect(g).connect(hl); b.start(); s = this._m = { b, g, l }; } s.g.gain.setTargetAtTime(on ? .4 : 0, ac.currentTime, .2); s.b.playbackRate.setTargetAtTime(1 + v * .14, ac.currentTime, .3); s.l.frequency.setTargetAtTime(480 + v * 90, ac.currentTime, .3); },
   krok(dt) { if (ac && this._t) this._t(dt); },
 };
+// aplikace pro Android při odchodu na pozadí zvuk zastaví
+window.__zvukPauza = p => { if (ac) p ? ac.suspend() : ac.resume(); };

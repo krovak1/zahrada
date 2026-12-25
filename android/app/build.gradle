@@ -1,0 +1,41 @@
+import groovy.json.JsonSlurper
+plugins { id 'com.android.application' }
+
+// číslo verze je společné s deb, rpm a exe
+def verze = new JsonSlurper().parse(file('../../electron/package.json')).version
+def cisla = verze.tokenize('.')*.toInteger()
+
+// hra se bere z kořene repozitáře, nic se neudržuje dvakrát
+def web = layout.buildDirectory.dir('web')
+def kopieWebu = tasks.register('kopieWebu', Sync) {
+    from('../..') { include 'index.html', 'styl.css', 'js/**', 'vendor/**', 'assets/**' }
+    into web
+}
+
+// podpisový klíč není v repozitáři, na GitHubu je v tajných hodnotách; bez něj se použije dočasný
+def klic = System.getenv('PODPIS_SOUBOR')
+def heslo = System.getenv('PODPIS_HESLO')
+
+android {
+    namespace 'cz.krovak1.zahrada'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'cz.krovak1.zahrada'
+        minSdk 26
+        targetSdk 35
+        versionCode cisla[0] * 10000 + cisla[1] * 100 + cisla[2]
+        versionName verze
+    }
+    if (klic) {
+        signingConfigs { vydani { storeFile file(klic); storePassword heslo; keyAlias 'zahrada'; keyPassword heslo } }
+    }
+    buildTypes {
+        release { signingConfig klic ? signingConfigs.vydani : signingConfigs.debug; minifyEnabled false }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    sourceSets { main { assets.srcDirs = [web] } }
+    lint { checkReleaseBuilds false }
+}
+tasks.named('preBuild') { dependsOn kopieWebu }
+
+dependencies { implementation 'androidx.webkit:webkit:1.12.1' }
