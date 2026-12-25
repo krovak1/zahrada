@@ -88,7 +88,7 @@ public class Hra extends Activity {
 
     /** Kontrola sestaveného APK v emulátoru. */
     private void zkouska(final int n) {
-        web.evaluateJavascript("window.__hotovo?(document.querySelector('#start').click(),__t.teleport('zahrada'),__t.krok(.05),__t.kresli(),'OK '+__t.ren.info.render.triangles):document.querySelector('#stav').textContent", v -> {
+        web.evaluateJavascript("window.__hotovo?(document.querySelector('[data-id=volna]').click(),__t.teleport('zahrada'),__t.krok(.05),__t.kresli(),'OK '+__t.ren.info.render.triangles):document.querySelector('#stav').textContent", v -> {
             boolean ok = v.contains("OK ");
             Log.i("zahrada", (ok ? "VYSLEDEK " : "ceka ") + v);
             if (!ok && n < 200) web.postDelayed(() -> zkouska(n + 1), 2000);
