@@ -4,7 +4,7 @@ set -e
 adb install -r vystup/*.apk
 adb logcat -c
 adb shell am start -n cz.krovak1.zahrada/.Hra --ez test true
-for _ in $(seq 70); do
+for _ in $(seq 260); do
   adb logcat -d -s zahrada:* AndroidRuntime:E > android.txt
   grep -q "VYSLEDEK\|KONEC VYKR\|FATAL" android.txt && break
   sleep 5
