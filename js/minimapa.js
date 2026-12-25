@@ -5,7 +5,7 @@ import { DOM_A, DOM_B, STANEK } from './sousedi.js';
 import { JEZERO } from './zahrada.js';
 import { OHR, JEZIRKO2, CHLEV } from './statek.js';
 import { POLE_R } from './materialy.js';
-import { LES, HAJ } from './mista.js';
+import { LES, HAJ, ROZ, VETRNIKY, SOLAR } from './mista.js';
 import { UZ, SOUS } from './zivot.js';
 const X0 = -345, X1 = 75, Z0 = -80, Z1 = 110, M = 4; // čtyři body na metr
 const E = (t, c) => { const e = document.createElement(t); if (c) e.className = c; return e; };
@@ -27,7 +27,7 @@ export function vytvorMinimapu(C) {
     for (const q of Object.values(OHR)) { g.strokeStyle = B.o; g.lineWidth = .5; g.strokeRect(q[0], q[2], q[1] - q[0], q[3] - q[2]); }
     el(JEZERO.x, JEZERO.z, JEZERO.rx, JEZERO.rz, B.v); el(JEZIRKO2.x, JEZIRKO2.z, 1.8, 1.4, B.v); el(KASNA.x, KASNA.z, 2.6, 2.6, B.v); el(LIPA.x, LIPA.z, 4, 4, B.s);
     const dum = (x, y, w, h) => { ob(x + .7, y + .7, w, h, 'rgba(0,0,0,.3)'); ob(x, y, w, h, B.st); g.strokeStyle = 'rgba(255,255,255,.35)'; g.lineWidth = .4; g.beginPath(); w > h ? (g.moveTo(x - w / 2, y), g.lineTo(x + w / 2, y)) : (g.moveTo(x, y - h / 2), g.lineTo(x, y + h / 2)); g.stroke(); };
-    for (const b of Object.values(BUD)) if (b.w) b.o % 2 ? dum(b.x, b.z, b.d, b.w) : dum(b.x, b.z, b.w, b.d); for (const d of DOMY) dum(d.x, d.z, d.w, 8); dum(3.7, 4.2, 7.8, 9); dum(-2.2, -15.1, 4, 5); dum(DOM_A.x, DOM_A.z, 9, 8); dum(DOM_B.x, DOM_B.z, 9, 8); dum(HAJ.x, HAJ.z, 7, 6); dum(CHLEV.x, CHLEV.z, 7, 4); dum(20.9, -9.6, 3, 4); dum(STANEK.x, STANEK.z, 3, 2);
+    for (const b of Object.values(BUD)) if (b.w) b.o % 2 ? dum(b.x, b.z, b.d, b.w) : dum(b.x, b.z, b.w, b.d); for (const d of DOMY) dum(d.x, d.z, d.w, 8); dum(3.7, 4.2, 7.8, 9); dum(-2.2, -15.1, 4, 5); dum(DOM_A.x, DOM_A.z, 9, 8); dum(DOM_B.x, DOM_B.z, 9, 8); dum(HAJ.x, HAJ.z, 7, 6); dum(CHLEV.x, CHLEV.z, 7, 4); dum(20.9, -9.6, 3, 4); g.strokeStyle = B.c; g.lineWidth = 1.5; g.beginPath(); g.moveTo(ROZ.x, cestaZ(ROZ.x)); g.lineTo(ROZ.x, ROZ.z); g.stroke(); dum(ROZ.x, ROZ.z, 6, 6); for (let i = 0; i < 6; i++) ob(SOLAR.x, SOLAR.z - 9 + i * 3.7, 26, 2, '#2c4a7c'); for (const [x, y] of VETRNIKY) { g.strokeStyle = '#f4f6f6'; g.lineWidth = .9; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.sin(i * 2.094) * 5, y - Math.cos(i * 2.094) * 5); g.stroke(); } } dum(STANEK.x, STANEK.z, 3, 2);
   }
   const PIS = [['S', 0, -1], ['V', 1, 0], ['J', 0, 1], ['Z', -1, 0]];
   function krok(dt) {

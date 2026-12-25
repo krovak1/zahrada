@@ -1,6 +1,6 @@
 # Dům na louce
 
-RPG s otevřeným světem o jednom roce na samotě a ve vesnici za lesem. Dům, chata s dílničkou, záhony, pole s traktorem, včely, dvůr se zvířaty, les s hájovnou a Lipová: hospoda, kino, škola, úřad, kostel, zdravotní středisko, sokolovna s hřištěm, policie, hasiči a obchody. 17 místních má práci, domov a denní rozvrh. Přes 90 úkolů ve čtyřech ročních obdobích, potom se hospodaří dál. K tomu volná prohlídka bez úkolů.
+RPG s otevřeným světem o dvou letech na samotě a ve vesnici za lesem. Dům, chata s dílničkou, záhony, pole s traktorem, včely, dvůr se zvířaty, les s hájovnou a Lipová: hospoda, kino, škola, úřad, kostel, zdravotní středisko, sokolovna s hřištěm, policie, hasiči a obchody. U cesty stojí rozhledna s vysílačem, větrníky a malá solární elektrárna. Přes 35 místních má jméno, domov a denní rozvrh a kolem nich chodí zákazníci, pacienti a hosté. Přes 140 úkolů, volby s následky, slavnosti, nečekané události, potom se hospodaří dál. K tomu volná prohlídka bez úkolů.
 
 Bez instalace v prohlížeči:
 
@@ -20,11 +20,12 @@ Soubor `index.html` nejde otevřít přímo, prohlížeč mu bez lokálního ser
 | pravé tlačítko myši | míření puškou a fotoaparátem |
 | C | dřep, tichý krok v lese |
 | Q | jiná semínka do ruky |
-| R | otočit stavbu při stavění |
+| R | otočit stavbu při stavění, v autě přeladit rádio |
+| G | zapískat na vlčáka a dát mu povel |
 | V, H, L | v autě pohled, klakson, světla |
 | F | na traktoru naložit a sklopit korbu |
 | Tab, Esc | menu, ukládání |
-| M, J, I, U, K, P | mapa, úkoly, inventář, vybavení, dovednosti, zápisky |
+| M, J, I, U, K, P, O | mapa, úkoly, inventář, vybavení, dovednosti, zápisky, album |
 | roh obrazovky | minimapa s kompasem, klik ji otevře celou, vypnout jde v nastavení |
 
 Hra se ukládá sama při spaní, po úkolech a každých 25 vteřin. K tomu má pět ručních pozic (Esc, Uložit hru). Čas běží, ale nic neuvadne ani neumře. Další den začne, když jdeš spát do chaty nebo do ložnice.
@@ -72,6 +73,10 @@ Večer jdou lidé domů a slepice do kurníku.
 - `js/rpg/ukoly2.js`: vedlejší úkoly z vesnice, od zvířat a z lesa
 - `js/rpg/staveni.js`: co se dá postavit na zahradě; `zivobyti.js` přátelství, obchody, trh, zvířata; `lov.js` puška a fotoaparát
 - `js/vesnice.js`: domy ve vsi, `js/obyvatele.js`: kdo kde bydlí a co kdy dělá (`LIDE`, `SAMOTA`), `js/aktivity.js`: kuželky, fotbal, kino a další
+- `js/ruch.js`: noví obyvatelé a kolemjdoucí, kde má být kdy plno (`SK`); `js/srandicky.js`: Ferda, paní Micková s kočkami, Dežo s houslemi
+- `js/vyhlidky.js`: rozhledna, větrníky, solární elektrárna; kde stojí, určuje `js/mista.js`
+- `js/rpg/hovory.js`: rozhovory lidí mezi sebou, hlášky a povídání s hráčem; po úpravě spusť `node nastroje/texty.mjs`
+- `js/rpg/ukoly4.js` druhý rok, `ukoly5.js` slavnosti, vlčák, události a další úkoly; `slavnosti.js`, `udalosti.js`, `pes.js`, `radosti.js`, `sachy.js` jejich chování
 - `js/statek.js` a `js/zvirata.js`: dvůr a zvířata, `js/auto.js` a `js/jizda.js`: auto
 - `js/hudba.js`: hudba, `js/uvod.js` a `js/ulozky.js`: hlavní menu a uložené hry
 - `js/sousedi.js`: domy sousedů a stánek

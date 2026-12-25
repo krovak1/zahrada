@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 import { VECI, jmeno } from './stav.js';
 import { JMENA, REC } from './ukoly.js';
+import { POVIDANI } from './hovory.js';
 import { T } from './tvar.js';
 import { DEKUJI, ZENY, ZAKAZNICI, ZAKVETY, ZAKNE } from './hlasky.js';
 import { NARADI } from './naradi.js';
@@ -51,9 +52,11 @@ export function vytvorZivobyti(R) {
     M: [['Rozhýbat záda (60 Kč)', () => { if (S().penize < 60) return oz('Nemáš dost peněz.'); S().penize -= 60; R.Z.hraj('praskot', C.poz()); R.energie = Math.max(R.energie, 700); R.udalost('masaz', null, 1); oz('Křuplo to a je to pryč. Dlouho poběžíš jako mladík.', 5); }]],
     E: [['Lékárna', () => obchod('Lékárna', [['vitamíny', 60], ['čaj', 38], ['cukr', 30]], vsechno(1.5, n => ['byliny', 'med', 'čaj'].includes(n)))]],
     N: [['Zeptat se na počasí', () => R.ui.rekni(JMENA.N, R.pocasiZitra?.() ? 'Koleno píchá. Zítra bude mokro, to ti povídám.' : 'Koleno mlčí. Zítra bude hezky.', null, () => { })]], C: [['Nahlásit, že je klid', () => { R.pritel('C', den('C2') ? 2 : 0); R.ui.rekni(JMENA.C, 'Výborně, občane. Kéž by takhle hlásili všichni.', null, () => { }); }]], F: [['Dát do kasičky (20 Kč)', () => { if (S().penize < 20) return oz('Kasička počká.'); S().penize -= 20; R.pritel('F', den('F2') ? 3 : 1); R.Z.hraj('cink'); oz('Pán Bůh zaplať. Doslova.'); }]],
+    De: [['Zahraj něco, Dežo!', () => { C.housle?.(45); R.pritel('De', den('De2') ? 1 : 0); }]], Il: [['Koupit koláč (55 Kč)', () => { if (S().penize < 55) return oz('Na koláč teď nemáš.'); S().penize -= 55; R.dostal('koláč', 1); }]],
     r: [['Nakoupit a prodat', () => R.ui.stanek()]], v: [['Zeptat se na radu', () => R.ui.rekni(JMENA.v, vyb(['Záhon si udělejte klidně další. V dílně je na to celý list. Já jich mám osm.', 'Kuřata chtějí teplo a klid. Jako já.', 'V sobotu jeďte na trh. Platí líp než ta naše Růžičková, ale to jsem neřekl.', 'Kováři Matějovi dejte nářadí. Po něm jde motyka sama.']), null, () => { })]],
   };
-  R.nabidkaRozhovoru = (k, text) => { const o = R.pribeh.NPC[k], L = [...(NAB[k] || [])]; if (['h', 't', 'a', 'b'].includes(k) || !NAB[k]) { } if (RAD[k] && (sv().dar ||= {})[k] != S().den) L.push(['Dát dárek', () => dar(k)]); if (den(k)) R.pritel(k, 1); if (!L.length) return false; L.push(['Zase půjdu', () => { }]); R.hlas(k, text); R.ui.rekni(`${JMENA[k]}  ${'♥'.repeat(srdce(k))}${'♡'.repeat(5 - srdce(k))}`, text, L.map(q => q[0]), i => { if (o) o.mluvi = 1; L[i][1](); }); return true; };
+  const povidej = k => { const P = POVIDANI[k], uz = (S().povidal ||= {})[k] ||= []; if (uz.length >= P.length) uz.length = 0; const V = P.map((_, i) => i).filter(i => !uz.includes(i)), i = V[Math.floor(Math.random() * V.length)]; uz.push(i); R.pribeh.rekni(P[i], () => { R.pritel(k, 1); R.udalost('povidal', k, 1); }); };
+  R.nabidkaRozhovoru = (k, text) => { const o = R.pribeh.NPC[k], L = [...(NAB[k] || [])]; if (['h', 't', 'a', 'b'].includes(k) || !NAB[k]) { } if (RAD[k] && (sv().dar ||= {})[k] != S().den) L.push(['Dát dárek', () => dar(k)]); if (POVIDANI[k]) L.push(['Popovídat si', () => povidej(k)]); if (den(k)) R.pritel(k, 1); if (!L.length) return false; L.push(['Zase půjdu', () => { }]); R.hlas(k, text); R.ui.rekni(`${JMENA[k]}  ${'♥'.repeat(srdce(k))}${'♡'.repeat(5 - srdce(k))}`, text, L.map(q => q[0]), i => { if (o) o.mluvi = 1; L[i][1](); }); return true; };
   // pulty: jde nakoupit i bez hledání člověka
   const pult = (x, y, z, text, f, kdy) => R.veci.push({ p: [x, y, z], r: 2.4, sirka: .8, kdy: () => R.bezi && (!kdy || kdy()), text, akce: f }), otev = (k, m) => () => { const o = R.pribeh.NPC[k]; return o && !o.skryt && o.rd?.mi == m; };
   pult(-220, Y + 1.15, 36.2, 'Koloniál: nakoupit a prodat', NAB.J[0][1], otev('J', 'pult')); pult(-244.6, Y + 1, 66.2, 'Pokladna: nakoupit', NAB.I[0][1], otev('I', 'pokl')); pult(-198.6, Y + 1.2, -7, 'Objednat si', NAB.H[0][1], otev('H', 'bar')); pult(-160.8, Y + 1.15, 6.6, 'Lékárna', NAB.E[0][1], otev('E', 'lekar'));
