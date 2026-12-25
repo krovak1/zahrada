@@ -1,25 +1,25 @@
 <!DOCTYPE html>
 <html lang="cs"><head><meta charset="utf-8"><title>Dům na louce</title>
-<meta name="claude:search" content="RPG hra s otevřeným světem a interaktivní 3D prohlídka rodinného domu, chaty a zahrady s kurníkem, včelínem, hřištěm, sadem a traktorem. Chůze z vlastního pohledu jako ve hře, volný let, kamera kolem domu, otevírání dveří, den a večer, řez po patrech. Realistické PBR materiály Poly Haven. 3D house walkthrough, first-person.">
+<meta name="claude:search" content="RPG hra s otevřeným světem: rodinný dům, chata, dvůr se zvířaty, les a vesnice Lipová s hospodou, kinem, školou a obchody, auto, traktor, včelín. Chůze z vlastního pohledu jako ve hře, volný let, kamera kolem domu, otevírání dveří, den a večer, řez po patrech. Realistické PBR materiály Poly Haven. 3D house walkthrough, first-person.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="styl.css"><link rel="stylesheet" href="rpg.css">
 <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
 </head><body>
 <canvas id="platno" aria-label="3D pohled na dům"></canvas>
+<div id="stmivac" aria-hidden="true"></div>
 <div id="uvod"><div class="karta">
-  <h1>Dům na louce</h1>
-  <p>Rok na samotě. Okopávej záhony, orej, starej se o včely a slepice, vycházej se sousedy a zjisti, co na louce schoval starý Josef.</p>
+  <h1><span>Dům</span> na louce</h1>
+  <p class="podtitul">Rok na samotě a ve vesnici za lesem</p>
   <div id="nacitani"><div class="drah"><i id="pruh"></i></div><small id="stav">Načítám textury a modely</small></div>
-  <div class="rada"><button id="pokracovat" hidden>Pokračovat</button><button id="pribeh" disabled>Hrát příběh</button><button id="start" class="druhe" disabled>Volná prohlídka</button><button id="jenkamera" class="druhe">Jen se podívat zvenku</button></div>
-  <dl><div><dt>W A S D</dt><dd>chůze</dd></div><div><dt>Myš</dt><dd>rozhled</dd></div><div><dt>Shift</dt><dd>běh</dd></div><div><dt>Mezerník</dt><dd>skok</dd></div><div><dt>E</dt><dd>použít, promluvit</dd></div><div><dt>Klik</dt><dd>pracovat s nářadím</dd></div><div><dt>Tab</dt><dd>menu příběhu</dd></div><div><dt>1 až 9</dt><dd>nářadí</dd></div></dl>
-</div></div>
+  <nav id="m-akce" aria-label="Hlavní menu" hidden></nav>
+</div><section id="m-panel" hidden></section></div>
 <nav id="lista">
   <div class="skup" role="group" aria-label="Režim pohledu"><button data-r="fps">Chůze</button><button data-r="let">Let</button><button data-r="kamera">Kamera</button></div>
-  <select id="kam" aria-label="Skočit na místo"><option value="">Skočit do…</option><option value="louka">Louka</option><option value="vchod">Vchod</option><option value="obyvak">Obývák</option><option value="kuchyne">Kuchyně</option><option value="terasa">Terasa</option><option value="loznice">Ložnice</option><option value="pokoj1">Dětský pokoj</option><option value="pokoj2">Druhý dětský pokoj</option><option value="koupelna">Koupelna</option><option value="balkon">Balkon</option><option value="uchaty">Před chatou</option><option value="chata">V chatě</option><option value="kurnik">Kurník</option><option value="zahrada">Záhony</option><option value="hriste">Hřiště</option><option value="vcelin">Včelín</option><option value="jezirko">Jezírko</option><option value="sad">Sad</option><option value="traktor">Traktor</option><option value="pole">Pole</option></select>
+  <select id="kam" aria-label="Skočit na místo"><option value="">Skočit do…</option><option value="louka">Louka</option><option value="vchod">Vchod</option><option value="obyvak">Obývák</option><option value="kuchyne">Kuchyně</option><option value="terasa">Terasa</option><option value="loznice">Ložnice</option><option value="pokoj1">Dětský pokoj</option><option value="pokoj2">Druhý dětský pokoj</option><option value="koupelna">Koupelna</option><option value="balkon">Balkon</option><option value="uchaty">Před chatou</option><option value="chata">V chatě</option><option value="kurnik">Kurník</option><option value="zahrada">Záhony</option><option value="hriste">Hřiště</option><option value="vcelin">Včelín</option><option value="jezirko">Jezírko</option><option value="sad">Sad</option><option value="traktor">Traktor</option><option value="pole">Pole</option><option value="dvur">Dvůr se zvířaty</option><option value="auto">Auto</option><option value="les">Les</option><option value="naves">Náves v Lipové</option><option value="market">Haléř Market</option><option value="hristeV">Fotbalové hřiště</option></select>
   <button id="rez"><span>Celý dům</span></button><button id="den"><span>Den</span></button><button id="svetla"><span>Světla</span></button><button id="saty" title="Převléct celou rodinu (O)"><span>Vánoční svetry</span></button><button id="zvuk" title="Zvuk (M)"><span>Zvuk</span></button>
   <select id="kvalita" aria-label="Kvalita obrazu"><option value="telefon">Pro telefon</option><option value="nizka">Nízká kvalita</option><option value="stredni">Střední kvalita</option><option value="vysoka">Vysoká kvalita</option></select>
 </nav>
-<div id="zamer"></div><div id="hint" hidden><kbd>E</kbd><span></span></div><div id="misto" hidden></div><div id="bublina" hidden></div><div id="kosik" hidden></div><div id="napoveda"></div>
+<div id="zamer"></div><div id="hint" hidden><kbd>E</kbd><span></span></div><div id="misto" hidden></div><div id="bublina" hidden></div><div id="kosik" hidden></div><div id="oznam" role="status" hidden></div><div id="napoveda"></div>
 <div id="paka"><i></i></div><div id="dotyk"><button id="nahoru">Nahoru</button><button id="dolu">Dolů</button><button id="akce">Použít</button></div>
 <script type="module" src="js/hra.js"></script>
 </body></html>

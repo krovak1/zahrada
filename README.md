@@ -1,6 +1,6 @@
 # Dům na louce
 
-RPG s otevřeným světem o jednom roce na samotě: dům, chata s dílničkou, záhony, pole s traktorem, včely, slepice, dva sousedi a tajemství starého včelaře Josefa. 59 úkolů ve čtyřech ročních obdobích, potom se hospodaří dál. K tomu volná prohlídka bez úkolů.
+RPG s otevřeným světem o jednom roce na samotě a ve vesnici za lesem. Dům, chata s dílničkou, záhony, pole s traktorem, včely, dvůr se zvířaty, les s hájovnou a Lipová: hospoda, kino, škola, úřad, kostel, zdravotní středisko, sokolovna s hřištěm, policie, hasiči a obchody. 17 místních má práci, domov a denní rozvrh. Přes 90 úkolů ve čtyřech ročních obdobích, potom se hospodaří dál. K tomu volná prohlídka bez úkolů.
 
 Bez instalace v prohlížeči:
 
@@ -17,11 +17,17 @@ Soubor `index.html` nejde otevřít přímo, prohlížeč mu bez lokálního ser
 | levé tlačítko myši | práce s nářadím v ruce, podržením pokračuje |
 | E | použít, sebrat, promluvit, postavit kolečko, nasednout |
 | 1 až 9, kolečko myši | vybrat nářadí, stejné číslo ho schová |
+| pravé tlačítko myši | míření puškou a fotoaparátem |
+| C | dřep, tichý krok v lese |
 | Q | jiná semínka do ruky |
-| Tab | menu |
+| R | otočit stavbu při stavění |
+| V, H, L | v autě pohled, klakson, světla |
+| F | na traktoru naložit a sklopit korbu |
+| Tab, Esc | menu, ukládání |
 | M, J, I, U, K, P | mapa, úkoly, inventář, vybavení, dovednosti, zápisky |
+| roh obrazovky | minimapa s kompasem, klik ji otevře celou, vypnout jde v nastavení |
 
-Hra se ukládá sama při spaní, po úkolech a každých 25 vteřin. Čas běží, ale nic neuvadne ani neumře. Další den začne, když jdeš spát do chaty nebo do ložnice.
+Hra se ukládá sama při spaní, po úkolech a každých 25 vteřin. K tomu má pět ručních pozic (Esc, Uložit hru). Čas běží, ale nic neuvadne ani neumře. Další den začne, když jdeš spát do chaty nebo do ložnice.
 
 ## Dabing
 
@@ -63,6 +69,11 @@ Večer jdou lidé domů a slepice do kurníku.
 - `js/rpg/stav.js`: věci, ceny, dovednosti, uložená hra
 - `js/rpg/prace.js`: záhony, listí, kolečko, opravy, rybaření; `pole.js`, `vcely.js`, `drevo.js` totéž pro pole, včely, dřevo a dílnu
 - `js/rpg/naradi.js`: ruce a nářadí; `svet.js` počasí a roční období; `menu.js` velké menu
+- `js/rpg/ukoly2.js`: vedlejší úkoly z vesnice, od zvířat a z lesa
+- `js/rpg/staveni.js`: co se dá postavit na zahradě; `zivobyti.js` přátelství, obchody, trh, zvířata; `lov.js` puška a fotoaparát
+- `js/vesnice.js`: domy ve vsi, `js/obyvatele.js`: kdo kde bydlí a co kdy dělá (`LIDE`, `SAMOTA`), `js/aktivity.js`: kuželky, fotbal, kino a další
+- `js/statek.js` a `js/zvirata.js`: dvůr a zvířata, `js/auto.js` a `js/jizda.js`: auto
+- `js/hudba.js`: hudba, `js/uvod.js` a `js/ulozky.js`: hlavní menu a uložené hry
 - `js/sousedi.js`: domy sousedů a stánek
 - `js/krajina.js`: louka, pole, stromy, cesta
 - `assets/postavy/saty/`: oblečení postav jako obrázky
@@ -91,5 +102,6 @@ Podpisový klíč do repozitáře nepatří. `vse.sh` ho vytvoří v `~/.config/
 - three.js: licence MIT, viz `vendor/three-LICENSE.txt`
 - Postavy: MakeHuman, CC0, přes balíček ara3d; svetry a ostatní oblečení vlastní
 - Pohyby postav: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+- Zvířata na dvoře a v lese, auto, traktor: vlastní
 - Psi: Quaternius, CC0. Slepice, kohout a kočka: OpenGameArt, CC0
 - Překližka a OSB na kurníku: z vlastních fotek

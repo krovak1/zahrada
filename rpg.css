@@ -38,3 +38,7 @@ body.hraje #lista,body.hraje #napoveda,body.hraje #kosik,body.hraje #misto{displ
 .mal :is(.npc,.cil) span{display:none}
 #rpg:has(.r-dia:not([hidden])) .r-dotyk,body:has(#rpg .r-dia:not([hidden])) :is(#paka,#dotyk){display:none!important}
 @media(max-height:500px){.m-okno header{padding:6px 12px;gap:4px 10px;flex-wrap:nowrap}.m-okno nav{flex-wrap:nowrap;overflow-x:auto;min-width:0}.m-okno nav button{font-size:15px;padding:0 10px;flex:none}.m-okno nav kbd{display:none}.m-info{font-size:13px;white-space:pre-line;flex:none}.m-zav{flex:none}.m-telo{padding:10px 14px}.m-telo h2{font-size:24px}.m-telo p{font-size:15px}.m-post canvas{max-height:58vh}}
+
+.m-bok{display:flex;flex-direction:column;gap:6px;overflow:auto}.m-bok .r-zal button{background:rgba(255,255,255,.12)}.m-srdce{color:#ff8d7a;font-size:30px!important;letter-spacing:3px;margin:0 0 4px!important}.m-sr{color:#ff8d7a}
+.m-hra{display:grid;grid-template-columns:minmax(230px,300px) 1fr;gap:clamp(16px,4vw,60px);overflow:auto}.m-svis{display:flex;flex-direction:column;gap:6px}.m-svis button{text-align:left;font-size:18px;min-height:52px;background:rgba(255,255,255,.08)}.m-svis .m-hl{background:var(--akc)}.m-svis button:hover{background:rgba(232,223,198,.2)}
+@media(max-width:760px){.m-hra{grid-template-columns:1fr}}

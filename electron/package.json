@@ -1,7 +1,7 @@
 {
   "name": "dum-na-louce",
   "productName": "Dum na louce",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "Dům, chata a zahrada na louce ve 3D",
   "main": "main.js",
   "author": "Marek Chromý <krovak1@users.noreply.github.com>",

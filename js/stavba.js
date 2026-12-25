@@ -109,7 +109,7 @@ export class Stavba {
     const w = .07, h = t / 2 + .015; for (const [a, b] of [[s0 - w, s0 + .02], [s1 - .02, s1 + w]]) this.lok(mat, m, a, b, y0, y1 + w, -h, h); this.lok(mat, m, s0 + .02, s1 - .02, y1 - .02, y1 + w, -h, h);
   }
   sestav(materialy) {
-    const koren = [0, 1, 2, 3].map(() => new THREE.Group()); // přízemí, patro, střecha, chata
+    const koren = [0, 1, 2, 3, 4].map(() => new THREE.Group()); // přízemí, patro, střecha, chata
     for (const [k, gs] of this.skupiny) {
       const [p, mat, bake] = k.split('|'); const g = mergeGeometries(gs, false); const mt = materialy[mat];
       if (!mt) throw new Error('chybí materiál ' + mat);
