@@ -1,0 +1,4 @@
+// Včelařský klobouk se sítí.
+import * as THREE from 'three';
+import { T } from './tvar.js';
+export function klobouk() { const g = new THREE.Group(), t = T(); t.soustruh('#e3cf9c', [[0, .1], [.07, .1], [.1, .085], [.108, .0], [.21, -.012], [.215, -.02], [.108, -.012], [.1, 0]]); t.valec('#4a3a2a', .1095, .1095, .028, 0, .012, 0, null, 30); g.add(t.sit()); const c = document.createElement('canvas'); c.width = c.height = 32; const k = c.getContext('2d'); k.strokeStyle = 'rgba(25,25,22,.85)'; k.lineWidth = 3; k.strokeRect(0, 0, 32, 32); const x = new THREE.CanvasTexture(c); x.wrapS = x.wrapT = THREE.RepeatWrapping; x.repeat.set(70, 24); const s = new THREE.Mesh(new THREE.CylinderGeometry(.205, .17, .3, 32, 1, true), new THREE.MeshStandardMaterial({ map: x, transparent: true, side: THREE.DoubleSide, depthWrite: false })); s.position.y = -.165; g.add(s); return g; }

@@ -38,6 +38,7 @@ else {
     okno.loadURL('dum://hra/index.html' + (TEST ? '?q=nizka&test' : ''));
     if (TEST) okno.webContents.on('did-finish-load', async () => { // kontrola sestaveného balíčku
       for (let i = 0; i < 90; i++) { if (await okno.webContents.executeJavaScript('!!window.__hotovo')) break; await new Promise(r => setTimeout(r, 1000)); }
+      await okno.webContents.executeJavaScript('__t.C0.pribeh(true).then(() => !!__t.C0.rpg)').then(r => console.log('PRIBEH', r));
       const o = await okno.webContents.executeJavaScript("__t.krok(.05);__t.kresli();JSON.stringify([document.querySelector('#stav').textContent,__t.ren.info.render.triangles,(()=>{try{localStorage.setItem('a','1');return localStorage.getItem('a')}catch(e){return e.message}})()])");
       console.log('VYSLEDEK', o); await new Promise(r => setTimeout(r, 1500)); fs.writeFileSync(process.env.TEST_SNIMEK || path.join(app.getPath('temp'), 'el.png'), (await okno.webContents.capturePage()).toPNG()); app.quit();
     });

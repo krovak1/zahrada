@@ -8,7 +8,7 @@ def cisla = verze.tokenize('.')*.toInteger()
 // hra se bere z kořene repozitáře, nic se neudržuje dvakrát
 def web = layout.buildDirectory.dir('web')
 def kopieWebu = tasks.register('kopieWebu', Sync) {
-    from('../..') { include 'index.html', 'styl.css', 'js/**', 'vendor/**', 'assets/**' }
+    from('../..') { include 'index.html', 'styl.css', 'rpg.css', 'js/**', 'vendor/**', 'assets/**' }
     into web
 }
 

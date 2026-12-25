@@ -5,6 +5,7 @@ if exist web rmdir /s /q web
 mkdir web
 copy ..\index.html web\ >nul
 copy ..\styl.css web\ >nul
+copy ..\rpg.css web\ >nul
 for %%d in (js vendor assets) do xcopy ..\%%d web\%%d\ /e /i /q >nul
 call npm install
 if errorlevel 1 goto chyba

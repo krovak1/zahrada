@@ -1,0 +1,3026 @@
+[
+ {
+  "id": "c647fa8970814172",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Tak. Zima je pryč, sníh slezl a zahrada vypadá, jako by po ní tancovali medvědi."
+ },
+ {
+  "id": "67f04ec8c0f391d7",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Nejdřív nářadí. Visí v dílničce v chatě, nad ponkem."
+ },
+ {
+  "id": "3482f087e3853212",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Dobré ráno! Vidím, že máš hrábě. To je dobře, protože já mám seznam."
+ },
+ {
+  "id": "ecb49d81f0cb0888",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Jak dlouhý?"
+ },
+ {
+  "id": "4772b03bdd3ae916",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Na celý rok. Ale neboj, nikam nespěcháme."
+ },
+ {
+  "id": "5c3c57cf0068049e",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Pod velkým stromem u hřiště je pořád loňské listí. Trávník pod ním ani nedýchá."
+ },
+ {
+  "id": "e7353582055ba9f8",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Shrab ho na hromádky, lopatou naházej do kolečka a odvez na kompost za záhony."
+ },
+ {
+  "id": "f0ad0f998fd39d64",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "A když to nechám větru?"
+ },
+ {
+  "id": "789c436138b60b5d",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Vítr na tom seznamu není. Ty ano."
+ },
+ {
+  "id": "3ccba0c4bb2175d4",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "To je jiná zahrada! A co to držíš?"
+ },
+ {
+  "id": "02d2cccb8d922ea7",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Bylo to pod listím. Starý papír, někdo na něj psal perem."
+ },
+ {
+  "id": "68ab3081f50834be",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Podepsaný Josef Růžička. To byl přece manžel té paní naproti přes cestu."
+ },
+ {
+  "id": "62e878ce08f0a0bc",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Schovej si to. Třeba je toho víc."
+ },
+ {
+  "id": "77d5ef390bf8766b",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Dobrý den, dobrý den. Koukám na ty záhony a srdce mě bolí. Samý plevel."
+ },
+ {
+  "id": "75500cdbc63424f1",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Vezměte motyku a okopejte aspoň deset míst. Pak si půjčte lopatku z dílny a zasaďte tohle."
+ },
+ {
+  "id": "f7be2b0c432246dd",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "A tady máte moji konev. Ta už pamatuje víc dešťů než my dva dohromady."
+ },
+ {
+  "id": "72045cf2368c546e",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "No vidíte! Teď zalévat každý den a hlavně nespěchat. Mrkev nemá ráda, když na ni někdo kouká."
+ },
+ {
+  "id": "6d7dfa31dc4093df",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Přes noc to vždycky kousek povyroste. Až se vyspíte, přijďte se podívat."
+ },
+ {
+  "id": "6a2b7b258a102158",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Bydlíme tu tři domy a zdravíme se jen přes louku. Běž se představit."
+ },
+ {
+  "id": "9d768c6b8583c39f",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Pan Vomáčka bydlí po cestě doleva, tam, co je ten rovný trávník. Paní Růžičková má stánek přímo proti nám."
+ },
+ {
+  "id": "0709c15ff8459aa5",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Stát! Kam šlapete? Aha, soused. Tak pojďte, ale po chodníku."
+ },
+ {
+  "id": "1cafabc4201df2fd",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Vomáčka jméno mé. Pětinásobný vítěz soutěže o největší dýni. Ve vsi mě znají i psi."
+ },
+ {
+  "id": "21a27c81568571ab",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Kolik lidí se té soutěže účastní?"
+ },
+ {
+  "id": "ac27f075bb81563c",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Letos? No, zatím já. Ale vyhrát se musí umět i tak."
+ },
+ {
+  "id": "710f846ac4a204a0",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Víte co? Vsadím se, že vaše dýně bude menší než můj klobouk. Na podzim se uvidí!"
+ },
+ {
+  "id": "b6adbd12b7493df0",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Dobrý den, konečně vás poznávám! Marie Růžičková. Mám tady stánek, aby mi nebylo smutno."
+ },
+ {
+  "id": "822a21849fbcf770",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Semínka, hřebíky, cukr, co je potřeba. A co vypěstujete, to od vás ráda koupím."
+ },
+ {
+  "id": "29684223e67868d3",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Našel jsem lístek od Josefa Růžičky. To byl váš muž?"
+ },
+ {
+  "id": "eea36dfd614db923",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Josef? Pane na nebi. Ano. Ta louka u vás bývala jeho. Měl tam včely."
+ },
+ {
+  "id": "96f62e2330d89937",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Kdybyste našel další, dejte mi vědět. Já už mám po něm jen klobouk."
+ },
+ {
+  "id": "eadcbe81c0dcedd2",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Tak co? Jací jsou?"
+ },
+ {
+  "id": "4b096296eaf2747b",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "On má největší dýně na světě a ona nejhodnější oči."
+ },
+ {
+  "id": "9a486b63f36b9e72",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Dýně na jaře nemá nikdo. Počkej, on se s tebou vsadil, že jo?"
+ },
+ {
+  "id": "6be7d302e015d9b0",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Pomoc! Mám mouku, mám formu, mám chuť. Nemám vejce."
+ },
+ {
+  "id": "358da99c8bd6ce04",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Slepice sedí tamhle v kurníku a tváří se, že o ničem neví."
+ },
+ {
+  "id": "f3e2ebdd42163996",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Šest! Jsi poklad. První kousek je tvůj, druhý taky, třetí si musíš ukrást."
+ },
+ {
+  "id": "2ec2c4e597ceb7f5",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Chcete orat? S tímhle kamením? To vám ten pluh odejde dřív než zima."
+ },
+ {
+  "id": "4df1856abac5799e",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Pole rodí kameny každé jaro. Můj děda říkal, že jsou to vejce od skřítků."
+ },
+ {
+  "id": "b7d9784073ad408b",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Dvanáct jich posbírejte a přineste. Já si z nich dělám skalku."
+ },
+ {
+  "id": "a111309860f47d8c",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Pěkný kousky. Tenhle vypadá jako moje tchyně. Toho dám dopředu."
+ },
+ {
+  "id": "04d0172ac73fa491",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Teď můžete orat. Traktor má klíčky v zapalování, to je na samotě bezpečné jako v bance."
+ },
+ {
+  "id": "4598bebcc6682c40",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "V chatě je taková zima, že se v ní i pavouk obléká."
+ },
+ {
+  "id": "87cae9f722205af1",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Za jezírkem stojí tři suché stromy. Jeden pokácej, naštípej ho na špalku vedle chaty a zatop."
+ },
+ {
+  "id": "2a3d8105709e8284",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "A sekera?"
+ },
+ {
+  "id": "e39dfc5445d62472",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Visí v dílničce. Nad ponkem, vedle kladiva."
+ },
+ {
+  "id": "cb6f68d977f5ef89",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "To je krása. Tady budu bydlet a do domu budu chodit na návštěvu."
+ },
+ {
+  "id": "5bd742e9e0e13618",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "V tom stromě byla dutina a v ní další lístek od Josefa."
+ },
+ {
+  "id": "8d75a8c644e5796b",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ten pán po sobě nechával stopy jako kočka chlupy."
+ },
+ {
+  "id": "930274b150b9388b",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Pipina utekla! To je ta bílá, co se kouká, jako by něco věděla."
+ },
+ {
+  "id": "fd6eb1b18a1d44fc",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Viděla jsem ji u domu, jak kráčí po silnici. Úplně normálně! Jako paní!"
+ },
+ {
+  "id": "010f559f32e02ce1",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Tady máš zrní. Když jí nasypeš, půjde za tebou. Ale nesmíš běžet, urazí se."
+ },
+ {
+  "id": "2864e36f6e5000d3",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Pipino! Ty jedna cestovatelko! Víš, jak jsme se báli?"
+ },
+ {
+  "id": "ab25ec081b401033",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Dívá se na tebe. To znamená děkuju. Nebo že má hlad."
+ },
+ {
+  "id": "d113ef5fd8bac4cd",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Tak, a teď se ukáže, kdo je hospodář a kdo jen vlastní holínky."
+ },
+ {
+  "id": "46ea8bbdca2fa12c",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Pluh máte zapřažený. Pole jsem vám vykolíkoval, oranžový fáborky. Jezděte rovně a nekoukejte za sebe."
+ },
+ {
+  "id": "1c2d51add95443c4",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Proč nekoukat za sebe?"
+ },
+ {
+  "id": "9891d046262878de",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Protože pak uvidíte, že jste nejel rovně."
+ },
+ {
+  "id": "9171013fea6e7fab",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "No. Támhleta brázda uhýbá. A támhleta taky. Ale na začátečníka slušný."
+ },
+ {
+  "id": "0e550aa3ea32ef77",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Plechovka z pole? Tu tam musel zahrabat starý Růžička. Ten schovával všechno. Jednou i sebe, před berňákem."
+ },
+ {
+  "id": "dfb4c3b81c63e2d6",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Zorat umí každej. Teď zasít. Secí stroj máte u traktoru, zapřáhněte ho místo pluhu."
+ },
+ {
+  "id": "ca9620ee624a8c81",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Osivo vám dávám, pytel jarní pšenice. Na podzim mi vrátíte pytel mouky. Nebo bochník. Spíš bochník."
+ },
+ {
+  "id": "c0cf9b44a3211301",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Výborně. Teď se modlete za déšť, ale jen za ten slušnej, co prší v noci."
+ },
+ {
+  "id": "f5b2548fa9933c19",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Nechci si stěžovat, ale ta lavička u jezírka pode mnou včera zasténala."
+ },
+ {
+  "id": "064feb190e32782f",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "A na kurníku je díra, kudy by prolezla liška i s kufrem. A schůdek u včelína se kýve."
+ },
+ {
+  "id": "45dbbcb0a54b7eed",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Prkna si vyrobíte v dílně ze špalků, hřebíky má paní Růžičková."
+ },
+ {
+  "id": "8e3b92cf46b27f22",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Ani nehlesne. To je na lavičku největší poklona."
+ },
+ {
+  "id": "8623ec0b01e05ae4",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Víte, tady jsem kdysi sedávala s panem Růžičkou. On mluvil jen o včelách a já o rajčatech. Rozuměli jsme si výborně."
+ },
+ {
+  "id": "7d265262e4dfec57",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Sýkorky hledají byt! Koukala jsem na ně a mají v zobáku mech. To znamená, že spěchají."
+ },
+ {
+  "id": "73514cf0b0a6481b",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Postavíš jim budku? S kulatými dveřmi. A pověsíme ji na jabloň u záhonů."
+ },
+ {
+  "id": "8e344fece2df9d02",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Už tam letí! Nesou si gauč! Teda mech."
+ },
+ {
+  "id": "b94269e98880c0a6",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Teď musíme mluvit potichu. Celé jaro."
+ },
+ {
+  "id": "06d3f4ed9194a219",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Potřebuju tajného agenta. Ztratila jsem náušnici po babičce, s modrým kamínkem."
+ },
+ {
+  "id": "4452c50041584cf7",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Šla jsem od jezírka k prvnímu stromu v sadu. Nebo ke druhému. Kochala jsem se."
+ },
+ {
+  "id": "1d1d20403e2d9226",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Ty jsi ji našel! Babička říkala, že je kouzelná. Kouzlo je v tom, že se vždycky ztratí."
+ },
+ {
+  "id": "11ed69435ba1605f",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Vlčák se nudí. Kouká na bránu a dělá hlavou takhle."
+ },
+ {
+  "id": "6b4a4ce288a64fe5",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Pohlaď ho, pak půjde s tebou. Musíte přes sad, kolem jezírka a na hřiště, to je naše tajná stezka."
+ },
+ {
+  "id": "d939a4c98074cc87",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Je šťastný! Vidíš, jak má jazyk? To je psí úsměv."
+ },
+ {
+  "id": "ba4b7306e87d62c9",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Mám prosbu, a klidně řekněte ne. Na pult mi chybí kytka. Růže ještě nekvetou."
+ },
+ {
+  "id": "00de83389f0742b3",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Tady máte cibulky. Za tři dny jsou venku, když se zalévají."
+ },
+ {
+  "id": "98988dab12ec50e4",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "To je nádhera. Josef mi nosil kytky v kapse u montérek. Vždycky byly placaté, ale voněly."
+ },
+ {
+  "id": "13889ef5ed51ab5e",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Víš, co mě napadlo? Oběd jen z toho, co je naše. Salát ze záhonu, vejce z kurníku a mrkev, co na ni nikdo nekoukal."
+ },
+ {
+  "id": "9cfd92fe228fc5e2",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Přines mi to a já prostřu na terase."
+ },
+ {
+  "id": "91a70213be8af4ac",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Tak na jaro. A na nás. A na Pipinu."
+ },
+ {
+  "id": "924015a68a077787",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "A na pana Vomáčku, že nám půjčil pytel osiva."
+ },
+ {
+  "id": "920ed6ea8719303f",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Dobře, i na něj. Zítra začíná léto, vyspi se. Bude horko a bude toho hodně."
+ },
+ {
+  "id": "d3b61e062a5ee476",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Dlouho jsem nad tím přemýšlela. Ten klobouk visí v předsíni patnáct let a jen na něj sedá prach."
+ },
+ {
+  "id": "6652b5db7ae1bf35",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Vezměte si ho. A tady je jeho dýmák. Včely mají rády klid a kouř jim řekne, že se nic neděje."
+ },
+ {
+  "id": "d92ac077377fbc98",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Nejdřív kouř, pak úl. Nikdy obráceně. Josef to jednou otočil a týden vypadal jako jeho vlastní dýně."
+ },
+ {
+  "id": "a3e0c63b7a59817f",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Našel jsem matku. Je velká a má modrou tečku."
+ },
+ {
+  "id": "fcae38aa9fa241b4",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Tečku dělal Josef vždycky štětečkem z mých řas. To jsem mu měla zakázat a nikdy jsem nezakázala."
+ },
+ {
+  "id": "a52314f253129a4d",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Máte klidné ruce. Včely to poznají."
+ },
+ {
+  "id": "48f34ae622ebbb4f",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "V červnu se včely rojí. Stará matka si sbalí půlku úlu a jde. Když nemá kam, jde k sousedům."
+ },
+ {
+  "id": "3443ac32077ad43b",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "A k Vomáčkovi bych je nepouštěla, ten by jim radil. Postavte nový úl, místo je na konci řady."
+ },
+ {
+  "id": "046633dbdb09c222",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Stojí rovně a voní dřevem. Kdybych byl včela, beru to i s hypotékou."
+ },
+ {
+  "id": "6ca8a11d00e6c3b3",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Pojď sem. Pomalu. Na jabloni za záhony visí něco velkého a bzučí to."
+ },
+ {
+  "id": "8a178ea878947923",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "To je roj! Ty se stěhují."
+ },
+ {
+  "id": "09bbc7d2532e96f6",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Tak jim pomoz s krabicemi, prosím tě. Paní Růžičková říkala vodou pokropit a pak do košíku."
+ },
+ {
+  "id": "ff233f749e0cecb9",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Už je pryč? Všechny?"
+ },
+ {
+  "id": "b7663770d8381eff",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Bydlí v novém. Dvě patra, výhled na sad."
+ },
+ {
+  "id": "eb468264ee9a2278",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Lepší bydlení než my."
+ },
+ {
+  "id": "b7ba259374865665",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Kvete lípa a v úlech to hučí jako v továrně. Teď se bude vytáčet."
+ },
+ {
+  "id": "5f1ec3794ca2604c",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Berte jen zavíčkované plásty a vždycky jim něco nechte. Medomet stojí ve včelíně, stačí točit klikou."
+ },
+ {
+  "id": "f1cab5e3d65e1ad6",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "A sklenice. Bez sklenic je z toho jen lepivé neštěstí."
+ },
+ {
+  "id": "493fd426e554cd3c",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Moment. Musím si sednout."
+ },
+ {
+  "id": "874e926c6c36a9f9",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Chutná přesně jako tenkrát. Lípa a trochu růže."
+ },
+ {
+  "id": "91fd3d9daac00bea",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Za medometem byl zastrčený další lístek."
+ },
+ {
+  "id": "ad2b3c1a65f2b342",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Papírové růže na sklenicích! To jsem lepila já. Celé večery. Měla jsem prsty jako od pryskyřice."
+ },
+ {
+  "id": "97d3e6c4557a26b1",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Mám plán. Marmeláda. Celý rok ji budeme mazat na chleba a myslet na léto."
+ },
+ {
+  "id": "b0ad8baffde47eca",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Tady jsou sazenice. Zasaď je, hlídej je a hlavně nesněz všechno na místě."
+ },
+ {
+  "id": "4db801be315f9e3b",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "A když jo?"
+ },
+ {
+  "id": "f5b6b501254b8609",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Tak budeš mít marmeládu jen ve vzpomínkách."
+ },
+ {
+  "id": "2643bbaa7b36aee8",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Hmm. Tohle je léto. V tekutém stavu."
+ },
+ {
+  "id": "be2431f8b5986298",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Máš ji i na nose. Nech si ji tam, sluší ti."
+ },
+ {
+  "id": "69bdf190adbaa3c2",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Tak co, sousede, sázka platí? Moje dýně už má svoje jméno. Alžběta."
+ },
+ {
+  "id": "483896c1351b4b85",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Poradím vám, protože jsem férovej. Dýně žere kompost. Bez kompostu vám naroste leda rohlík."
+ },
+ {
+  "id": "e700380345669e16",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Kompost mám. Celou hromadu listí."
+ },
+ {
+  "id": "c6ad7e282e9d1608",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "No jo. Tak to jsem radit neměl."
+ },
+ {
+  "id": "153f5db80d807c1e",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Dobře, Alžběto. Uvidíme, kdo z koho."
+ },
+ {
+  "id": "9bd92b3ee660d075",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Špačci už sedí na drátech a mají ubrousky kolem krku. Třešně jsou zralé!"
+ },
+ {
+  "id": "0432b54cd9bae090",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Natrhejte, kolik unesete. A z části upečte koláč, já přinesu tvaroh. Teda, já ho sním."
+ },
+ {
+  "id": "677e1cf8795efe41",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Kůrka křupe, náplň teče. To je vysvědčení se samými jedničkami."
+ },
+ {
+  "id": "ac497b7baf49d427",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Pst. V tom vašem jezírku je kapr jak vrata. Viděl jsem ho. On mě taky."
+ },
+ {
+  "id": "5356d0747e17859c",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Půjčím vám prut. Nahodíte, čekáte, a až splávek zmizí, tak cuknete. Ne dřív, ne pozdějc."
+ },
+ {
+  "id": "2e53c18494ed588e",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Tři mi přineste. Já bych šel sám, ale mám alergii na čekání."
+ },
+ {
+  "id": "9cdf9a1b04875b2f",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Tohle nejsou vrata. To jsou tak dvířka od kredence. Ale na másle to nikdo nepozná."
+ },
+ {
+  "id": "cb52d84419fb9631",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Prut si nechte. Vám berou, mně jen závidí."
+ },
+ {
+  "id": "a7ec5a8bdbec9a9b",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Ten plot jsme natírali každé léto spolu. Teď je šedivý jako já."
+ },
+ {
+  "id": "4ea5477138b16d1e",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Barvu vám dám, jen už mě neposlouchají záda. Část po pravé straně branky by stačila."
+ },
+ {
+  "id": "95594a4ae439e226",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Září až k lesu! Teď bude mít Vomáčka pocit, že musí natřít ten svůj."
+ },
+ {
+  "id": "ac4e000ab0107047",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "A víte co? On ho opravdu natře. Uvidíte."
+ },
+ {
+  "id": "92b9df1c901be390",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Závod! Postavila jsem trať. Musíš proběhnout všechny branky."
+ },
+ {
+  "id": "dbe283954a315441",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Já budu počítat do osmdesáti. Umím do sto, ale tolik času nemáš."
+ },
+ {
+  "id": "fcb3ad672e59761d",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Připravit, pozor, a držíš Shift? Teď!"
+ },
+ {
+  "id": "7038a2c0f44636fe",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Vyhrál jsi! Tady je medaile. Je z víčka od marmelády, ale je pravá."
+ },
+ {
+  "id": "66914285531f3a22",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Teď schovávaná! Ty pikáš. Otoč se. Nekoukej. Koukáš!"
+ },
+ {
+  "id": "6d73ad0b9c62ea0d",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Když se přiblížíš, budu se chichotat. To je moje slabina."
+ },
+ {
+  "id": "41c0f2a88de77b69",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Třikrát! Ty snad vidíš skrz stromy."
+ },
+ {
+  "id": "bb2d3ec94d870aa9",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Příště se schovám do kurníku. Teda, nic jsem neřekla."
+ },
+ {
+  "id": "b485dca3a365f06f",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "V zimě léčí tři věci: heřmánek, med a návštěva. O heřmánek se stará léto."
+ },
+ {
+  "id": "78c67c6bdb3ee721",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Roste na louce podél cesty. Deset hrstí a máme vystaráno."
+ },
+ {
+  "id": "47aba89eff008cc8",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Pět mně a pět vám. Pověste to hlavou dolů, ať má krev v hlavě, jak říkával Josef."
+ },
+ {
+  "id": "4ea81e1fa3f36026",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Kopla jsem do míče a on letěl. A letěl. A pak nevím."
+ },
+ {
+  "id": "43d1080a9fd74fdd",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Směr byl jezírko. Nebo nebe."
+ },
+ {
+  "id": "750af39221ece3da",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Míči! Ty jsi mokrý! Kde jsi byl? Neodpovídá. Uražený."
+ },
+ {
+  "id": "4d548fae2e7da467",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Lidé z vesnice jezdí kvůli vaší zelenině na kole až sem! Jen ji nemám do čeho dát."
+ },
+ {
+  "id": "ad7efa6e2ec320f3",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Dvě bedýnky by mi hodně pomohly."
+ },
+ {
+  "id": "731567700fadc80f",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Pevné jako trezor. Do jedné dám rajčata a do druhé tajně čokoládu."
+ },
+ {
+  "id": "96f477fe22db28c8",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Rajče je jako dítě. Chce teplo, pravidelnou vodu a něco, o co se opřít."
+ },
+ {
+  "id": "6d2779b8ee0519d0",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Tady máte sazeničky. Jsou z mých vlastních semínek, tak jim nedělejte ostudu."
+ },
+ {
+  "id": "cf93dcc9c6f36797",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Hm. Sladké, a na konci trošku drzé. Tak má rajče být."
+ },
+ {
+  "id": "7437556b8b48a790",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Uděláme letní posezení. Všichni u jednoho stolu, i kdyby se Vomáčka chlubil až do rána."
+ },
+ {
+  "id": "d7c569c34dfafd29",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Pozvi oba sousedy a přines med, marmeládu a kytku na stůl."
+ },
+ {
+  "id": "c4b8efe8071e209c",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Posezení? A bude tam ona? Teda, bude tam i paní Růžičková?"
+ },
+ {
+  "id": "af46727980b6b9a9",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Bude."
+ },
+ {
+  "id": "7bb9e5cbe8eb7777",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Tak já si vezmu tu lepší košili. Ne že by na tom záleželo."
+ },
+ {
+  "id": "b4c83b91c20a8a82",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Mě? Na terasu? Patnáct let jsem k té louce nevkročila."
+ },
+ {
+  "id": "be6bdcdeef357602",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Přijdu. A přinesu bábovku. A kapesník."
+ },
+ {
+  "id": "cc074babdd2ff17b",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Slyšíš to? Vomáčka se směje. Já nevěděla, že to umí."
+ },
+ {
+  "id": "bb282078e6921d89",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Paní Růžičková mu vypráví, jak Josef zakopal vlastní peněženku a tři roky ji hledal."
+ },
+ {
+  "id": "511ccdba6b3bbbc2",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Tohle léto si budu pamatovat. Vyspi se, ráno už bude cítit podzim."
+ },
+ {
+  "id": "53f43fbfd0aca164",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Sousede! Slyšíte? To šustí vaše pšenice. Volá, že chce do mlýna."
+ },
+ {
+  "id": "87ac267d780c305d",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Zapřáhněte sklízecí vlečku a jeďte. A tentokrát se klidně ohlédněte, je to krása."
+ },
+ {
+  "id": "f3c5eb1c69fbbd9c",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Dodržel jste slovo. To se dneska nosí míň než klobouky."
+ },
+ {
+  "id": "e06705c743e59b07",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Upeču bochník a půlku vám přinesu. Tu menší, abyste nezpychnul."
+ },
+ {
+  "id": "a44d6f893b16f367",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Je to tady! Dýňová soutěž! Porota je paní Božena, je nestranná a špatně vidí."
+ },
+ {
+  "id": "0c9d7be15d2a21af",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Přineste tu svou ke stánku. Alžběta už tam čeká. Přivezl jsem ji na kárce a pod dekou, ať nenastydne."
+ },
+ {
+  "id": "1f45b24409abf964",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Tak, vážíme. Dýně pana Vomáčky: dvacet osm kilo."
+ },
+ {
+  "id": "08f6b087c5bb5b74",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Slyšeli jste? Dvacet osm! Alžběto, ukloň se!"
+ },
+ {
+  "id": "8787550b23e10775",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "A dýně od sousedů: třicet jedna kilo a dvě deka."
+ },
+ {
+  "id": "c8a0f6a824ef89e9",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "To není možné. Ta váha je podjatá."
+ },
+ {
+  "id": "8cc905c924b97710",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Já bych řekla, že je hlavně krásná. Obě jsou krásné. Kdo mi podá brýle?"
+ },
+ {
+  "id": "cf17b40480f484a0",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Vítězí sousedi! A pan Vomáčka dostává čestné uznání za nejlépe pojmenovanou dýni."
+ },
+ {
+  "id": "fc4540ccf30302e5",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Čestné uznání. To ještě nemám. To si zarámuju."
+ },
+ {
+  "id": "382eb72446d6e23b",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Hádej, co je na seznamu."
+ },
+ {
+  "id": "5204b03a205800fb",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Listí."
+ },
+ {
+  "id": "51bd846f4d8ea46e",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Listí! Tentokrát barevné, takže tě to bude bavit víc."
+ },
+ {
+  "id": "6485759786ec260b",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Hotovo. A strom se tváří, že za nic nemůže."
+ },
+ {
+  "id": "b6380bdf36c9dcab",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Pršelo, svítí slunce a mně se zdálo o hřibech. To je znamení."
+ },
+ {
+  "id": "9e4024b6418174e0",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Rostou pod smrky, za jezírkem a u cesty. Ber jen hnědé. Červené s puntíky jsou z pohádky."
+ },
+ {
+  "id": "c15d5dd2e69dbdf4",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Ty první."
+ },
+ {
+  "id": "ef3ef56ec581c7e4",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Proč já první?"
+ },
+ {
+  "id": "38b076d5c77a2a5b",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Protože jsi je sbíral. Mňam. Žijeme? Žijeme. Přidej mi."
+ },
+ {
+  "id": "6f76e34eaaa4a171",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Slyšíte to bouchání? To padají jablka. Každé, co spadne, je jeden smutný štrúdl."
+ },
+ {
+  "id": "4c544c2ef990fd62",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Natrhejte jich třicet a upečte koláč. A pár jich nechte ježkům."
+ },
+ {
+  "id": "974957353ad4cc39",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Skořice. Dal jste tam skořici. Vy jste se ode mě přece jen něco naučil."
+ },
+ {
+  "id": "8cc69ec0da588cdb",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Můj drak se utrhl! Letěl nad pole a mával mi ocasem."
+ },
+ {
+  "id": "8f15cc0d4e843c59",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Je červený. Možná se bojí. Je to jeho první cesta do ciziny."
+ },
+ {
+  "id": "83d0b7ee8a1df0de",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Draku! Byl jsi v zahraničí! Co jsi jedl?"
+ },
+ {
+  "id": "2fd7df7d01fcb89b",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Kdo je tam? Aha, vy. Nebo Alžběta?"
+ },
+ {
+  "id": "a07644ccb27aa0cd",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Ztratil jsem brýle. Bez nich poznám leda traktor, a to jen když běží."
+ },
+ {
+  "id": "5d5e6c1716a71763",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Byl jsem u dýní, pak u kůlny, a pak už jsem neviděl, kde jsem."
+ },
+ {
+  "id": "0b4655e0c495e156",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "To je světa! Vy máte bílý dům? Já myslel, že je to mlha."
+ },
+ {
+  "id": "755d83a61350e160",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Hele, a nikomu to neříkejte. Hlavně ne přes silnici."
+ },
+ {
+  "id": "f3270ddc77c24fe5",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Pojď honem! Pipina sedí na papíru a nechce slézt!"
+ },
+ {
+  "id": "17c8006740ca5ae6",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Dala jsem jí zrní a papír jsem vytáhla. Je na něm písmo jako na těch ostatních. Přečti to, já čtu jen velká písmena."
+ },
+ {
+  "id": "6ef0e3a7bea591e7",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Truhla. U staré hrušky, tři kroky k západu slunce. A klíč má Marie."
+ },
+ {
+  "id": "398779cabeca6f04",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Poklad! Já to věděla! Pipina to taky věděla!"
+ },
+ {
+  "id": "80faa0d79b0fa9cf",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Klíč? Ano. Visí mi na krku od jeho pohřbu. Nikdy jsem nevěděla, od čeho je."
+ },
+ {
+  "id": "06b39e49dab4cc9a",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Vezměte si ho. A prosím vás, ať je v té truhle cokoli, přijďte mi to říct sám."
+ },
+ {
+  "id": "416ca46b0fa87349",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Zapečetěný dopis. A pod ním recept na medovinu, psaný stejným perem."
+ },
+ {
+  "id": "a4a587c66578053b",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Marii, až budeme staří. Tohle nebudu otevírat já."
+ },
+ {
+  "id": "8d4a6f9c077071e7",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "To je jeho písmo. A ta pečeť, to je knoflík od mého svatebního kabátku. Toho jsem se nahledala."
+ },
+ {
+  "id": "b580569c2c246b49",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Přečtěte mi to, prosím. Mně se nějak mlží."
+ },
+ {
+  "id": "124c78b966b76304",
+  "kdo": "Josef",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-16%",
+  "text": "Milá Marie. Jestli tohle čteš, jsem už asi u včel natrvalo. Nebuď smutná dlouho, stačí do lípy."
+ },
+ {
+  "id": "e533909cd58910e7",
+  "kdo": "Josef",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-16%",
+  "text": "Med po růžích nevoněl nikdy. Voněl po tobě, protože jsi ho lepila. Uvař medovinu, pozvi sousedy a sedni si s nimi venku."
+ },
+ {
+  "id": "55d18a7b666e029a",
+  "kdo": "Josef",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-16%",
+  "text": "A louku dej někomu, kdo nebude spěchat. Tvůj Josef."
+ },
+ {
+  "id": "0342a65311d03e59",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Kdo nebude spěchat."
+ },
+ {
+  "id": "74517bd7c1085cac",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "On vás neznal, a přesto vás tam napsal."
+ },
+ {
+  "id": "0757fc9d8e9544b9",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Včely nám daly med, my jim dáme cukr. Tak to chodí od pradávna."
+ },
+ {
+  "id": "76999277a7f75213",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Každému úlu kilo. Dva balíčky máte ode mě, zbytek je ve stánku."
+ },
+ {
+  "id": "376cee7978893641",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Tak, holky. Dobrou noc a na jaře ahoj."
+ },
+ {
+  "id": "fc69dcb94b48c1f3",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Mám ten recept na lednici. Med, byliny a trpělivost. První dvě věci máte, třetí vám půjčím."
+ },
+ {
+  "id": "a8a3571515dd4da6",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Na zdraví, Josefe. A na vaše."
+ },
+ {
+  "id": "26e0ed3dee34018d",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Ježíš, to je silné. To je celý on."
+ },
+ {
+  "id": "f89f3091272504da",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ta dýně zabírá půl kuchyně. Buď se nastěhuje oficiálně, nebo z ní bude polévka."
+ },
+ {
+  "id": "ff9c02ad7532cea2",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Hustá, oranžová, horká. Podzim v talíři."
+ },
+ {
+  "id": "a76af83bbe48da05",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "To je z tý vaší dýně? Hm. Alžběta by byla lepší. Ale tu já sníst nemůžu, ta je rodina."
+ },
+ {
+  "id": "e8c90e833f6fa410",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Dřevo? Dřeva mám dost. Spoustu. Támhle to."
+ },
+ {
+  "id": "ac82fa6430109ab9",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "To jsou tři polena."
+ },
+ {
+  "id": "567694cac85150dc",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "To jsou tři velký polena. No dobře. Bolí mě záda. Kdybyste měl dvanáct navíc, tak já bych je nevyhodil."
+ },
+ {
+  "id": "921956c55106272e",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Hm. Suchý, rovný. Děkuju."
+ },
+ {
+  "id": "338a87a0e8c780d9",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "To slovo jste nikde neslyšel, jasný?"
+ },
+ {
+  "id": "88fad34a95dc2aa2",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Záhony se na zimu ukládají jako děti. Sundat pyžamo z plevele a okopat."
+ },
+ {
+  "id": "237bbf4e858a12c6",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Tak. Dobrou noc, mrkve."
+ },
+ {
+  "id": "bb02e94f78b2288c",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Dnes to poprvé táhne od lesa. Zatopíš v chatě? Dám vařit čaj a všichni přijdou."
+ },
+ {
+  "id": "24f40104c06bfc20",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Paní Růžičková četla ten dopis nahlas. A Vomáčka smrkal do ubrousku a tvrdil, že je to od sena."
+ },
+ {
+  "id": "548be881add9699c",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "V listopadu."
+ },
+ {
+  "id": "ab51889af6c06558",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Od velmi pozdního sena. Dobrou noc. Zítra prý napadne sníh."
+ },
+ {
+  "id": "72cab25eec3f0ab4",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Podívej se ven! Nic nevidíš? Přesně. To je sníh."
+ },
+ {
+  "id": "7942e2df7490d8b5",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Prohrabeš chodník od terasy k chatě? Paní Božena se bojí, že ji najdeme až na jaře."
+ },
+ {
+  "id": "63c22bc4329f09a7",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ulice jako ve městě. Jen bez aut, bez lidí a bez starostí."
+ },
+ {
+  "id": "e6f4bc6082fc1802",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Sýkorky klepou na okno. Chtějí jídelní lístek!"
+ },
+ {
+  "id": "25e951f0d20662d4",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Postavíme jim restauraci. Se střechou, ať jim nesněží do polévky."
+ },
+ {
+  "id": "ceecf3449d13e699",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "První host! A druhý! A Pipina se dívá zespodu a říká, že chce taky rezervaci."
+ },
+ {
+  "id": "7ab89fd1ef646def",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Josef v zimě každý týden obcházel úly a poslouchal. Říkal, že zdravé včelstvo zní jako vzdálené moře."
+ },
+ {
+  "id": "87058abb6718d34e",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Já moře nikdy neviděla. Ale slyšela jsem ho každou zimu."
+ },
+ {
+  "id": "372ab6b92f5f3a57",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Moře. Všude moře."
+ },
+ {
+  "id": "042c7547c8f7b70c",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Tak to přežijí. A my taky."
+ },
+ {
+  "id": "d1897f04d9b2dbcf",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Sněhulák! Musíme postavit sněhuláka! Bude se jmenovat pan Koule."
+ },
+ {
+  "id": "95929c47636a5a94",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Ty nabírej lopatou a já budu velet."
+ },
+ {
+  "id": "908d8e26b6b6cbd0",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Nos! Teď voní zimu. Dobrý den, pane Koule!"
+ },
+ {
+  "id": "c9e3d99d11b20af5",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Říká, že mu je horko. To je divný pán."
+ },
+ {
+  "id": "b79be3749e7fcef7",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Pan Koule říkal, že by chtěl vidět sáňky. Červené. Červené jsou nejrychlejší, to ví každý."
+ },
+ {
+  "id": "a5c5e65bf5d8082e",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Jéééé! Ty jedou i když stojí!"
+ },
+ {
+  "id": "bbfc81f1baddd387",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Budeš můj navigátor. Navigátor sedí vzadu a křičí."
+ },
+ {
+  "id": "7141e7e1db86c71e",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Detektivní případ. Každé ráno jsou u kurníku stopy a slepice mají plné volátko."
+ },
+ {
+  "id": "f093b0a5c165c9ae",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Někdo k nám v noci chodí a tajně je krmí! Stopy vedou k silnici. Já bych šla sama, ale mám jen jedny suché ponožky."
+ },
+ {
+  "id": "22cea8b93c0e6b31",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Pane Vomáčko. Máte na botách zrní."
+ },
+ {
+  "id": "a09e2215e739a027",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "To je, to je od sena."
+ },
+ {
+  "id": "97882fd44d2f64df",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "V zimě?"
+ },
+ {
+  "id": "956ebd55a471e27f",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "No dobře! Ta bílá, Pipina. Chodí na mě tak smutně koukat. Tak jí nosím večeři. Jenom ob den. Každý den."
+ },
+ {
+  "id": "72b5e0bf283a6ef7",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Neprozradíte mě? Mám pověst."
+ },
+ {
+  "id": "fc9a083eb890cc3f",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Pachatel je znám. Prosí o diskrétnost."
+ },
+ {
+  "id": "ff30652afda4f08e",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Vomáčka! Já to věděla. Pod tou košilí bije slepičí srdce."
+ },
+ {
+  "id": "710efdb9cfb926e7",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Mám dvanáct druhů cukroví. V hlavě. Do trouby je potřebuju přemluvit s vámi."
+ },
+ {
+  "id": "9455ee22e800f27a",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Med, čtyři vejce a trochu obilí na mouku. Upečte dvě várky, jedna vždycky záhadně zmizí."
+ },
+ {
+  "id": "23176c04529bf9ab",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Rozplývá se. Jako včerejší sníh a dnešní diety."
+ },
+ {
+  "id": "575ed9221f555a6b",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Věnec na dveře. Jeden nám, jeden paní Růžičkové a jeden tajnému krmiči slepic."
+ },
+ {
+  "id": "99202fb3635fc6dd",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Potřebuju dvanáct šišek. Hledej pod smrky."
+ },
+ {
+  "id": "c2c88ae2e9ed4e3c",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Tahle vypadá jako ježek v obleku. Tu dám doprostřed."
+ },
+ {
+  "id": "3a48d5725ddd616b",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Bám rýbu. To nic dení."
+ },
+ {
+  "id": "470968b62df71d83",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "To máte z těch nočních procházek."
+ },
+ {
+  "id": "37a791a7882d5cbb",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Jakých prodcházek? Hepčí."
+ },
+ {
+  "id": "f296d8a16dcb33ce",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Heřmánek od Růžičkový? A med od vás? No jo."
+ },
+ {
+  "id": "c634b47630d6d3f8",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Víte, já na tý samotě třicet let dělal, že nikoho nepotřebuju. Dělal jsem to dobře. A bylo to pitomý."
+ },
+ {
+  "id": "048b77542e6b41b4",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Potřebujeme stromek. Ne velký, ne malý, ne křivý. Prostě ten správný."
+ },
+ {
+  "id": "4684d3bae64ba033",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Za sadem jeden roste. Na jaře za něj zasadíme dva nové."
+ },
+ {
+  "id": "4121529eecb3681c",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Svítí! Jak to, že svítí?"
+ },
+ {
+  "id": "698f7e879af89fb3",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Panel z chaty a trocha drátu."
+ },
+ {
+  "id": "0e3f56d8d38b67a6",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "To je nejhezčí stromek široko daleko. Protože je široko daleko jediný."
+ },
+ {
+  "id": "9791d4d31f1df80e",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Dárky. Vím, co dáme všem. To nejlepší, co máme. Med."
+ },
+ {
+  "id": "fe00291a396a5751",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Sklenici pro každého. Něco jsem ti schovala ve spíži, kdyby ses rozprodal."
+ },
+ {
+  "id": "5f0bee40cba854b8",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Celé léto ve sklenici. Schovám si ho na den, kdy bude nejhůř. Takže na úterý."
+ },
+ {
+  "id": "799fb1f2b33c868f",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Můžu ho jíst lžící? Můžu? Pipina taky?"
+ },
+ {
+  "id": "309098bbae3da1dd",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Já pro vás taky něco mám. Semínka. Od pana Růžičky. Schovávala jsem je na správné ruce."
+ },
+ {
+  "id": "be4017a0e3713a38",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Pro mě? Já pro vás nic nemám. Teda mám. Tady. Je to plaketa."
+ },
+ {
+  "id": "66ea6b36ad624dd1",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Nejlepší soused, první místo."
+ },
+ {
+  "id": "facf9b81ccc0b62b",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Soutěžil jste sám. Ale vyhrát se musí umět i tak."
+ },
+ {
+  "id": "cccbdb68805ea2b9",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Nalepil jste na něj papírovou růži."
+ },
+ {
+  "id": "894ddd0cf1a05306",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "To jste neměl. Teď budu brečet na zákazníky."
+ },
+ {
+  "id": "eaab38401e722697",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Dneska je ten večer. Zatop v chatě, ať je tam teplo. Všichni přijdou."
+ },
+ {
+  "id": "99fe1881168493b3",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Tak. Rok. Pamatuješ si, jak jsi na jaře stál u chaty a měl v ruce jen hrábě?"
+ },
+ {
+  "id": "5d636e16d90f56c5",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Pamatuju si hlavně ten seznam."
+ },
+ {
+  "id": "193dfd28b449edc6",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Přátelé, dovolte mi pár slov. Připravil jsem si jich čtyřicet stran."
+ },
+ {
+  "id": "981dd44a046421e4",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Sedněte si, Vomáčko, a nalijte si medovinu."
+ },
+ {
+  "id": "c1aebd7f4dde8963",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Dobře. Tak jen jedno slovo. Děkuju."
+ },
+ {
+  "id": "9fc037518d5dec53",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Pipina taky děkuje! Přišla! Kdo ji pustil dovnitř?"
+ },
+ {
+  "id": "ac34a5c62dd1aa28",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Já o ničem nevím."
+ },
+ {
+  "id": "5458f3bf0797a45f",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Josef napsal, ať tu louku dám někomu, kdo nebude spěchat. Tak ji máte. A já jsem měla po letech zase plný stůl."
+ },
+ {
+  "id": "cf2fa02dd06e7a2b",
+  "kdo": "Ty",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Tak na Josefa. Na včely. A na další jaro."
+ },
+ {
+  "id": "d24d8b3da3bdd5e8",
+  "kdo": "Josef",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-16%",
+  "text": "Dvanáctého března. Dnes jsem na louce postavil první úl. Lidi z vesnice říkali, že na samotě mi budou k ničemu. Jenže včely vesnici nepotřebují. Potřebují lípu, ticho a někoho, kdo jim nebude překážet."
+ },
+ {
+  "id": "9c62722e4bc23445",
+  "kdo": "Josef",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-16%",
+  "text": "V zimě jsem kácel u jezírka a v dutém stromě jsem našel starý roj. Nechal jsem ho být. Kdo bere jen to, co mu dají, ten nikdy nepřijde s prázdnou."
+ },
+ {
+  "id": "e49486e055b08976",
+  "kdo": "Josef",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-16%",
+  "text": "Marie dnes prošla kolem pole a nesla růže. Zeptala se, jestli med umí vonět po růžích. Řekl jsem, že ano. Neuměl. Tak jsem kolem úlů vysadil čtyřicet růží, ať nelžu."
+ },
+ {
+  "id": "d43f76d73034ffa9",
+  "kdo": "Josef",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-16%",
+  "text": "Letos jsme vytočili sto kilo. Marie nalepila na každou sklenici růži z papíru. Recept na medovinu mám hotový. Schovám jí ho, ať má překvapení, až budeme staří a nebude co dělat."
+ },
+ {
+  "id": "7e23fe937d42f79d",
+  "kdo": "Josef",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-10Hz",
+  "rychlost": "-16%",
+  "text": "Ruce už neposlouchají. Truhlu jsem zakopal u staré hrušky, tři kroky k západu slunce. Klíč má Marie, jen neví od čeho je. Kdo tohle čteš, udělej mi radost a dones jí to."
+ },
+ {
+  "id": "a884ee7cc25f8f37",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ten seznam? Už je kratší. O jeden řádek."
+ },
+ {
+  "id": "36b9ce59a973e4ac",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Slyšíš ty ptáky? Jaro má dneska koncert."
+ },
+ {
+  "id": "01e4bd7e19759e12",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Dej si pauzu. To je taky na seznamu."
+ },
+ {
+  "id": "5ba76ecfb400afef",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Na terase je stín a limonáda."
+ },
+ {
+  "id": "35add936f039614b",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Voní to kouřem a jablky. Tohle mám nejradši."
+ },
+ {
+  "id": "7d42c0eb9043211f",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Vem si bundu."
+ },
+ {
+  "id": "42048c3b6223e61e",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Boty vyklepat, prosím."
+ },
+ {
+  "id": "4b1d0ca0631361b3",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Sníh tlumí všechno. I Vomáčku."
+ },
+ {
+  "id": "40b7c0e721846202",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Jaro! Mám rýmu a jsem šťastná."
+ },
+ {
+  "id": "beff76877d68d745",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Kdybys šel kolem kurníku, pozdravuj."
+ },
+ {
+  "id": "4e5940a53838efd9",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Je takové horko, že máslo podalo výpověď."
+ },
+ {
+  "id": "a1dc92e2bf25a88c",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Peču. Nesahej na to. Dobře, jeden."
+ },
+ {
+  "id": "3604fb2faacd3657",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Našla jsem list ve tvaru srdce. A pak dalších sto."
+ },
+ {
+  "id": "e7df56bb3b22d6ea",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Dneska je den na deku a knížku."
+ },
+ {
+  "id": "6b3e34563d40883e",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Mám troje ponožky a pořád málo."
+ },
+ {
+  "id": "10ef00c4af4d2545",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Kdo snědl cukroví? Nedívej se na mě."
+ },
+ {
+  "id": "afb9fb5cb7578efc",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Viděla jsem žížalu dlouhou jako tkanička!"
+ },
+ {
+  "id": "f97da5d7d39c31fd",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Pipina dneska snesla vajíčko a byla na sebe pyšná."
+ },
+ {
+  "id": "d2b2da8c9d5addec",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Umím stojku! Skoro. Podrž mi nohy."
+ },
+ {
+  "id": "f69da102a088531d",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Cvrčci hrajou na housle. Koukala jsem."
+ },
+ {
+  "id": "022722e32d79b790",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Skákala jsem do listí. Už tam není hromada."
+ },
+ {
+  "id": "bd79a40f16d063c3",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Kaštany jsou kamarádi do kapsy."
+ },
+ {
+  "id": "e749fdd11e618150",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Pan Koule má nového kamaráda. Vránu."
+ },
+ {
+  "id": "a925d713e9253816",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Vyplázla jsem jazyk na rampouch. Nedělej to."
+ },
+ {
+  "id": "2a98ab1778912f89",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Půda se probouzí. Slyšíte, jak dýchá?"
+ },
+ {
+  "id": "b03057469b9ded7b",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Mrkev sejte, když kvete zlatý déšť."
+ },
+ {
+  "id": "5ceb6d3b9c6b464c",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Zalévejte ráno, nebo večer. V poledne jen sebe."
+ },
+ {
+  "id": "5f8ab26195a193fe",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Rajčata si dnes povídala. Prý jste šikovný."
+ },
+ {
+  "id": "033949de7b64ca47",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Podzim je nedělní odpoledne roku."
+ },
+ {
+  "id": "b9062459ea00549a",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Semínka si schovejte. Budoucnost se vejde do obálky."
+ },
+ {
+  "id": "b1f6f1f8219a8097",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Pod sněhem se teď zahradě zdají sny."
+ },
+ {
+  "id": "a9986c35c2948cd7",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Zimu přežije ten, kdo má čaj a plány."
+ },
+ {
+  "id": "51bf7f235e1b321b",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Můj trávník má osm centimetrů. Všude. Měřil jsem to."
+ },
+ {
+  "id": "f9cba2d971628a22",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Traktor si můžete pouštět po šestý ráno. Já jsem vzhůru od čtyř."
+ },
+ {
+  "id": "15b851eeb3312536",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Alžbětě jsem koupil slunečník. Dýni, ne ženě."
+ },
+ {
+  "id": "c144b29ae820f114",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Horko? To nic není. V šestaosmdesátým, to bylo horko."
+ },
+ {
+  "id": "e71915a88ee1a802",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Čestné uznání visí v obýváku. Vedle barometru."
+ },
+ {
+  "id": "513d94d835ae83ce",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Listí? Já ho vysávám."
+ },
+ {
+  "id": "0f1344e0d2d89135",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Zima prověří charakter. A trubky."
+ },
+ {
+  "id": "d0560ace1a0db7bb",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Slepice? Jaké slepice? Já žádné slepice neznám."
+ },
+ {
+  "id": "c04e176c80911b77",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Semínka mám čerstvá, slova stará."
+ },
+ {
+  "id": "d858c31b1a67b3b9",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Růže už pučí. Budou bílé, jako vždycky."
+ },
+ {
+  "id": "5007563d1ba20dd0",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Vezměte si jablko do stínu."
+ },
+ {
+  "id": "f689ca0858c65785",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Dnes ráno jsem na louce slyšela včely až sem."
+ },
+ {
+  "id": "353ad5227eb5d8f9",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "V mlze vypadá váš včelín, jako by tam Josef pořád byl."
+ },
+ {
+  "id": "5c631f41bc039ef8",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Prodávám dýně. Ne, Alžběta na prodej není."
+ },
+ {
+  "id": "f68ea719d339fbe5",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Mám tu termosku. Dáte si?"
+ },
+ {
+  "id": "cdc6447e1b6e590d",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Sníh je papír, na který ještě nikdo nenapsal."
+ },
+ {
+  "id": "2009a97840e3d217",
+  "kdo": "Hospodář",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+2%",
+  "text": "Ahoj! Slepice už mají nasypáno."
+ },
+ {
+  "id": "1c85193b32113d01",
+  "kdo": "Hospodář",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+2%",
+  "text": "Pojď se podívat na včelín, to je můj sen."
+ },
+ {
+  "id": "e45168659bc5daea",
+  "kdo": "Hospodář",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+2%",
+  "text": "Dneska je krásně, co?"
+ },
+ {
+  "id": "57a9e22a365d290d",
+  "kdo": "Hospodář",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+2%",
+  "text": "Chata je hotová, teď dodělávám zahradu."
+ },
+ {
+  "id": "c31a264f94e3a9a3",
+  "kdo": "Hospodář",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+2%",
+  "text": "V kamnech v chatě si můžeš zatopit."
+ },
+ {
+  "id": "a2941c97f86615fb",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Ahoj! Dáš si kafe na terase?"
+ },
+ {
+  "id": "129566a2ccf8ae2b",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Jahody jsou letos výborné, ochutnej."
+ },
+ {
+  "id": "314a4de8cc01fbe0",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Viděl jsi kočky? Nejspíš se někde vyhřívají."
+ },
+ {
+  "id": "e5e3b5f7851d56f1",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Mám ráda, když tu voní dřevo."
+ },
+ {
+  "id": "1499519918ac6efe",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Ahoj! Zrovna zametám terasu."
+ },
+ {
+  "id": "43c0b4c0be62af48",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Nechceš natrhat třešně na koláč?"
+ },
+ {
+  "id": "58b633fd94a23eca",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Pudl spí na koberci v obýváku."
+ },
+ {
+  "id": "4ae97561897e9512",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "U jezírka je v rákosí spousta žab."
+ },
+ {
+  "id": "e94a5fe40723036b",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Koukej, jak jezdím na skluzavce!"
+ },
+ {
+  "id": "611213b920c83ebe",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Pojď si taky zahoupat!"
+ },
+ {
+  "id": "7d0e9f7bfba8190e",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Slepice snesla vajíčko!"
+ },
+ {
+  "id": "c9a10f0b19f5fdca",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Vlčák je můj kamarád."
+ },
+ {
+  "id": "2f6da6bb0ba4f856",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Postavila jsem hrad z písku."
+ },
+ {
+  "id": "3679a2b9ef2cbcf9",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Dobrý den! Rajčata už se červenají."
+ },
+ {
+  "id": "d1ac9bf16560afbd",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Salát potřebuje zalít."
+ },
+ {
+  "id": "0351c9f0b1d6c09b",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Tyhle květiny mám nejradši."
+ },
+ {
+  "id": "375d4ac164d5e278",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Natrhejte si jablka, je jich letos dost."
+ },
+ {
+  "id": "19010fb1cf7c8669",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Dobrej! Dýně mi letos přerostou i plot."
+ },
+ {
+  "id": "68771bb6cb03f3d1",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Tráva sekaná do pruhů, to je základ slušnýho dvora."
+ },
+ {
+  "id": "60737d344c18ad3c",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Slepice? Ty vaše se mi dívaj přes plot."
+ },
+ {
+  "id": "5290a45f22f2c0dd",
+  "kdo": "Pan Vomáčka",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "-22Hz",
+  "rychlost": "-6%",
+  "text": "Kdybyste něco potřeboval, já o tom vím nejvíc."
+ },
+ {
+  "id": "954d64579702242c",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Dobrý den! Dneska mám čerstvé sazenice."
+ },
+ {
+  "id": "9db062327a4af93d",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Muž tu měl včely čtyřicet let."
+ },
+ {
+  "id": "ad35cffa662ea66b",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Růže chtějí klid a kávovou sedlinu."
+ },
+ {
+  "id": "22577444f2f457fc",
+  "kdo": "Paní Růžičková",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-26Hz",
+  "rychlost": "-12%",
+  "text": "Vezměte si jablíčko, na zdraví."
+ },
+ {
+  "id": "fe57f8893deb8e08",
+  "kdo": "Hospodář",
+  "hlas": "cs-CZ-AntoninNeural",
+  "vyska": "+6Hz",
+  "rychlost": "+2%",
+  "text": "Dobrý večer! Doma je teplo."
+ },
+ {
+  "id": "b7ab2a11d9f6dc12",
+  "kdo": "Hanka",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+0Hz",
+  "rychlost": "+4%",
+  "text": "Dobrý večer! Doma je teplo."
+ },
+ {
+  "id": "f7e93fff310221c0",
+  "kdo": "Tereza",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+14Hz",
+  "rychlost": "+10%",
+  "text": "Dobrý večer! Doma je teplo."
+ },
+ {
+  "id": "3a5007de0c84e03b",
+  "kdo": "Anička",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "+70Hz",
+  "rychlost": "+8%",
+  "text": "Dobrý večer! Doma je teplo."
+ },
+ {
+  "id": "0d8c767d9a66c265",
+  "kdo": "Paní Božena",
+  "hlas": "cs-CZ-VlastaNeural",
+  "vyska": "-12Hz",
+  "rychlost": "-6%",
+  "text": "Dobrý večer! Doma je teplo."
+ }
+]

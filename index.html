@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 <html lang="cs"><head><meta charset="utf-8"><title>Dům na louce</title>
-<meta name="claude:search" content="Interaktivní 3D prohlídka rodinného domu, chaty a zahrady s kurníkem, včelínem, hřištěm, sadem a traktorem. Chůze z vlastního pohledu jako ve hře, volný let, kamera kolem domu, otevírání dveří, den a večer, řez po patrech. Realistické PBR materiály Poly Haven. 3D house walkthrough, first-person.">
+<meta name="claude:search" content="RPG hra s otevřeným světem a interaktivní 3D prohlídka rodinného domu, chaty a zahrady s kurníkem, včelínem, hřištěm, sadem a traktorem. Chůze z vlastního pohledu jako ve hře, volný let, kamera kolem domu, otevírání dveří, den a večer, řez po patrech. Realistické PBR materiály Poly Haven. 3D house walkthrough, first-person.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="styl.css">
+<link rel="stylesheet" href="styl.css"><link rel="stylesheet" href="rpg.css">
 <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
 </head><body>
 <canvas id="platno" aria-label="3D pohled na dům"></canvas>
 <div id="uvod"><div class="karta">
   <h1>Dům na louce</h1>
-  <p>Dům, chata a zahrada, ve které se žije. Projdi se, nasyp slepicím, zatop v kamnech, pohlaď vlčáka nebo se podívej na včelín.</p>
+  <p>Rok na samotě. Okopávej záhony, orej, starej se o včely a slepice, vycházej se sousedy a zjisti, co na louce schoval starý Josef.</p>
   <div id="nacitani"><div class="drah"><i id="pruh"></i></div><small id="stav">Načítám textury a modely</small></div>
-  <div class="rada"><button id="start" disabled>Načítám…</button><button id="jenkamera" class="druhe">Jen se podívat zvenku</button></div>
-  <dl><div><dt>W A S D</dt><dd>chůze</dd></div><div><dt>Myš</dt><dd>rozhled</dd></div><div><dt>Shift</dt><dd>běh</dd></div><div><dt>Mezerník</dt><dd>skok</dd></div><div><dt>E</dt><dd>použít, promluvit</dd></div><div><dt>1 2 3</dt><dd>chůze, let, kamera</dd></div></dl>
+  <div class="rada"><button id="pokracovat" hidden>Pokračovat</button><button id="pribeh" disabled>Hrát příběh</button><button id="start" class="druhe" disabled>Volná prohlídka</button><button id="jenkamera" class="druhe">Jen se podívat zvenku</button></div>
+  <dl><div><dt>W A S D</dt><dd>chůze</dd></div><div><dt>Myš</dt><dd>rozhled</dd></div><div><dt>Shift</dt><dd>běh</dd></div><div><dt>Mezerník</dt><dd>skok</dd></div><div><dt>E</dt><dd>použít, promluvit</dd></div><div><dt>Klik</dt><dd>pracovat s nářadím</dd></div><div><dt>Tab</dt><dd>menu příběhu</dd></div><div><dt>1 až 9</dt><dd>nářadí</dd></div></dl>
 </div></div>
 <nav id="lista">
   <div class="skup" role="group" aria-label="Režim pohledu"><button data-r="fps">Chůze</button><button data-r="let">Let</button><button data-r="kamera">Kamera</button></div>

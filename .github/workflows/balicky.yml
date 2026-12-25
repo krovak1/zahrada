@@ -22,6 +22,7 @@ jobs:
           sudo apt-get install -y ./electron/vystup/*.deb
           timeout 300 xvfb-run -a -s "-screen 0 1440x860x24" dum-na-louce --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --test-snimek 2>&1 | tee beh.txt
           grep VYSLEDEK beh.txt
+          grep "PRIBEH true" beh.txt
         env: { TEST_SNIMEK: '${{ github.workspace }}/linux.png' }
       - uses: actions/upload-artifact@v4
         with: { name: linux, path: "electron/vystup/*.deb\nelectron/vystup/*.rpm\nlinux.png", if-no-files-found: error }

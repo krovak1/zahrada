@@ -33,6 +33,20 @@ export const Z = {
     case 'smich': if (V(.3, 8)) for (let i = 0; i < 5; i++) this.hlas(o, t + i * .17, [[0, 520 - i * 20], [1, 400]], [[850, 4, 1], [1500, 5, .6], [2900, 6, .3]], .11, .7, .3); break;
     case 'pozdrav': if (V(.22, 5)) { const z = 150 + N() * 90; for (let i = 0; i < 3; i++) this.hlas(o, t + i * .19, [[0, z * (1 + N() * .2)], [1, z * (.9 + N() * .25)]], [[450 + N() * 400, 5, 1], [1200 + N() * 800, 6, .6]], .16, .7, .05); } break;
     case 'ptak': if (V(.12, 14)) { const f = 2600 + N() * 2200, typ = N(); if (typ < .4) for (let i = 0; i < 4 + N() * 5; i++) this.ton(o, f * (1 + (i % 2) * .22), f * (.86 + N() * .3), t + i * .11, .08, 'sine', .01, .7); else if (typ < .75) { for (let i = 0; i < 3; i++) this.ton(o, f, f * 1.35, t + i * .24, .17, 'sine', .03, .7); } else for (let i = 0; i < 12; i++) this.ton(o, f * 1.1, f * .95, t + i * .055, .04, 'triangle', .006, .5); } break;
+    case 'hrabani': if (V(.3)) { this.sumek(o, t, .38, 'bandpass', 3000, .7, .7, 1700); for (let i = 0; i < 5; i++) this.sumek(o, t + i * .06, .04, 'highpass', 4200, 1, .4); } break;
+    case 'kopnuti': if (V(.5)) { this.ton(o, 110, 45, t, .16, 'sine', .003, .9); this.sumek(o, t, .16, 'lowpass', 900, .7, .7); this.sumek(o, t + .07, .22, 'bandpass', 2200, .6, .22); } break;
+    case 'seknuti': if (V(.55, 12)) { this.ton(o, 210, 85, t, .11, 'triangle', .002, 1); this.sumek(o, t, .07, 'bandpass', 1500, 1.2, 1); } break;
+    case 'klepnuti': if (V(.45, 9)) { this.ton(o, 1250, 900, t, .07, 'square', .001, .18); this.sumek(o, t, .05, 'bandpass', 2300, 2, .9); this.ton(o, 240, 160, t, .09, 'sine', .002, .7); } break;
+    case 'hlina': V(.4) && (this.sumek(o, t, .3, 'lowpass', 1100, .6, .8, 350), this.sumek(o, t + .08, .2, 'bandpass', 2600, .5, .25)); break;
+    case 'leje': if (V(.3)) { this.sumek(o, t, .85, 'bandpass', 3400, .5, .5, 2400); for (let i = 0; i < 9; i++) this.ton(o, 900 + N() * 900, 1500 + N() * 900, t + i * .08, .04, 'sine', .004, .12); } break;
+    case 'mech': V(.35) && this.sumek(o, t, .32, 'bandpass', 700, .7, .8, 1500); break;
+    case 'natira': V(.3) && this.sumek(o, t, .4, 'bandpass', 1500, .6, .5, 900); break;
+    case 'svist': V(.35) && this.sumek(o, t, .22, 'bandpass', 900, 1.6, .9, 3200); break;
+    case 'praskot': if (V(.8, 22)) for (let i = 0; i < 12; i++) this.sumek(o, t + i * i * .013, .05, 'bandpass', 900 + N() * 1400, 1.5, .5 + N() * .5); break;
+    case 'zuch': if (V(.9, 24)) { this.ton(o, 80, 28, t, .5, 'sine', .004, 1); this.sumek(o, t, .6, 'lowpass', 700, .5, 1, 160); } break;
+    case 'papir': V(.2) && (this.sumek(o, t, .1, 'highpass', 3000, .7, .5), this.sumek(o, t + .09, .12, 'highpass', 4200, .7, .4)); break;
+    case 'ukol': if (V(.24)) [392, 523, 659].forEach((f, i) => this.ton(o, f, f, t + i * .12, .35, 'triangle', .01, .5)); break;
+    case 'hotovo': if (V(.26)) [523, 659, 784, 1047].forEach((f, i) => this.ton(o, f, f, t + i * .1, .5, 'triangle', .01, .5)); break;
     case 'cvrcek': if (V(.035)) for (let i = 0; i < 9; i++) this.ton(o, 4300, 4250, t + i * .045, .03, 'triangle', .005, 1); break; } },
   smycka(k, zapni, p, h = .3) { if (!ac) return; let s = smycky[k]; if (!s && zapni) { const b = ac.createBufferSource(), l = ac.createBiquadFilter(), g = ac.createGain(), q = ac.createStereoPanner(); b.loop = true;
       if (k == 'ohen') { const B = ac.createBuffer(1, ac.sampleRate * 3, ac.sampleRate), x = B.getChannelData(0); let y = 0; for (let i = 0; i < x.length; i++) { y = y * .985 + (N() * 2 - 1) * .015; x[i] = y * 2.2; } for (let c = 0; c < 46; c++) { const a = Math.floor(N() * (x.length - 900)), v = .2 + N() * .7; for (let i = 0; i < 500; i++) x[a + i] += (N() * 2 - 1) * v * Math.exp(-i / 60); } b.buffer = B; l.type = 'lowpass'; l.frequency.value = 5200; }

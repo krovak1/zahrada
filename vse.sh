@@ -15,6 +15,8 @@ if [ ! -d .git ]; then
   if git fetch -q origin main 2>/dev/null; then git reset -q --mixed origin/main; git branch -q -u origin/main; fi
 fi
 [ -z "$VERZE" ] || [[ "$VERZE" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Verze musí vypadat jako 1.0.1"; exit 1; }
+# český dabing: namluví jen nové repliky, bez internetu nebo Pythonu se přeskočí
+if [ -z "${BEZ_DABINGU:-}" ]; then ./dabing.sh || echo "Dabing se nepodařil celý, hra použije titulky. Zkus později ./dabing.sh"; fi
 git add -A
 git diff --cached --quiet || git commit -q -m "Úpravy $(date +%Y-%m-%d)"
 if git ls-remote --exit-code origin main >/dev/null 2>&1; then git pull -q --rebase -X theirs origin main; fi

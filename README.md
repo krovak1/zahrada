@@ -1,6 +1,6 @@
 # Dům na louce
 
-Dům, chata, kurník, včelín, hřiště, sad a pole s traktorem. Chodí se tu z vlastního pohledu jako ve hře.
+RPG s otevřeným světem o jednom roce na samotě: dům, chata s dílničkou, záhony, pole s traktorem, včely, slepice, dva sousedi a tajemství starého včelaře Josefa. 59 úkolů ve čtyřech ročních obdobích, potom se hospodaří dál. K tomu volná prohlídka bez úkolů.
 
 Bez instalace v prohlížeči:
 
@@ -9,7 +9,30 @@ Bez instalace v prohlížeči:
 
 Soubor `index.html` nejde otevřít přímo, prohlížeč mu bez lokálního serveru nedovolí načíst modely. Internet potřeba není.
 
-## Ovládání
+## Ovládání příběhu
+
+| Klávesa | Akce |
+|---|---|
+| WASD, myš, Shift, mezerník | chůze, rozhled, běh, skok |
+| levé tlačítko myši | práce s nářadím v ruce, podržením pokračuje |
+| E | použít, sebrat, promluvit, postavit kolečko, nasednout |
+| 1 až 9, kolečko myši | vybrat nářadí, stejné číslo ho schová |
+| Q | jiná semínka do ruky |
+| Tab | menu |
+| M, J, I, U, K, P | mapa, úkoly, inventář, vybavení, dovednosti, zápisky |
+
+Hra se ukládá sama při spaní, po úkolech a každých 25 vteřin. Čas běží, ale nic neuvadne ani neumře. Další den začne, když jdeš spát do chaty nebo do ložnice.
+
+## Dabing
+
+Repliky namluví české hlasy Edge TTS (Antonín a Vlasta, postavy se liší výškou a rychlostí). Je potřeba internet a Python 3.
+
+- Linux: `./dabing.sh`
+- Windows: `dabing.bat`
+
+Nahrávky se uloží do `assets/dabing`, při dalším spuštění se dodělají jen nové. Bez nich hra ukazuje titulky. `vse.sh` dabing spouští sám, přeskočíš ho pomocí `BEZ_DABINGU=1 ./vse.sh`. Po změně textů spusť nejdřív `node nastroje/texty.mjs`. Hlasy a výšku postav nastavuje `HLASY` v `js/rpg/ukoly.js`.
+
+## Ovládání volné prohlídky
 
 | Klávesa | Akce |
 |---|---|
@@ -36,6 +59,11 @@ Večer jdou lidé domů a slepice do kurníku.
 - `js/zivot.js`: lidé, psi, kočky, slepice, včely; co říkají (`REC`) a co dělají (`PLAN`)
 - `js/funkce.js`: skříně, voda, kamna, hrnky, sbírání
 - `js/zvuky.js`: zvuky, všechny se počítají za běhu
+- `js/rpg/ukoly.js`: příběh, úkoly a všechny rozhovory
+- `js/rpg/stav.js`: věci, ceny, dovednosti, uložená hra
+- `js/rpg/prace.js`: záhony, listí, kolečko, opravy, rybaření; `pole.js`, `vcely.js`, `drevo.js` totéž pro pole, včely, dřevo a dílnu
+- `js/rpg/naradi.js`: ruce a nářadí; `svet.js` počasí a roční období; `menu.js` velké menu
+- `js/sousedi.js`: domy sousedů a stánek
 - `js/krajina.js`: louka, pole, stromy, cesta
 - `assets/postavy/saty/`: oblečení postav jako obrázky
 

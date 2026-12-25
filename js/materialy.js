@@ -6,10 +6,16 @@ export const gi = {
   gDenR: { value: null }, gDenG: { value: null }, gDenB: { value: null }, gLamR: { value: null }, gLamG: { value: null }, gLamB: { value: null },
   gMin: { value: new THREE.Vector3() }, gSize: { value: new THREE.Vector3(1, 1, 1) }, gDen: { value: new THREE.Vector3(1, 1, 1) }, gLampa: { value: 0 },
   gBox2: { value: new THREE.Vector4(-999, 1, 0, 1) }, gEnv: { value: 0 }, gRef: { value: 1 }, uCas: { value: 0 }, uKam: { value: new THREE.Vector3() }, uSlunce: { value: new THREE.Vector3(0, 1, 0) }, uSlBarva: { value: new THREE.Color(0, 0, 0) },
+  uRoc: { value: new THREE.Vector4(0, 0, 0, 0) }, // jaro, podzim, sníh, mokro
+  uPoleM: { value: (() => { const t = new THREE.DataTexture(new Uint8Array(4), 1, 1); t.needsUpdate = true; return t; })() }, uPoleZ: { value: new THREE.Vector4(0, 0, 0, 0) }, // zapnuto, vzrůst, zralost
 };
+export const POLE_R = { x: 37, z: -14, s: 24 }; // kus pole, na kterém se hospodaří
 const HLAV = /* glsl */`
 precision highp sampler3D;
-uniform sampler3D gDenR,gDenG,gDenB,gLamR,gLamG,gLamB; uniform vec3 gMin,gSize,gDen; uniform float gLampa,gEnv,gRef; uniform vec4 gBox2; varying vec3 vWP;
+uniform sampler3D gDenR,gDenG,gDenB,gLamR,gLamG,gLamB; uniform vec3 gMin,gSize,gDen; uniform float gLampa,gEnv,gRef; uniform vec4 gBox2; varying vec3 vWP; uniform vec4 uRoc;
+float venku(vec3 p){ // 0 pod střechou
+  if(p.x>-3.5&&p.x<0.&&p.z>1.9&&p.z<9.8&&p.y<2.5) return 0.; if(p.x>-.3&&p.x<7.6&&p.z>-.4&&p.z<8.8&&p.y<3.7+max(0.,3.9-abs(p.z-4.19))*.9-.3) return 0.;
+  if(p.x>-4.2&&p.x<-.1&&p.z>-17.6&&p.z<-12.6&&p.y<2.92-abs(p.z+15.1)*.343) return 0.; if(p.x>-18.95&&p.x<-16.&&p.z>-24.1&&p.z<-19.5&&p.y<2.1) return 0.; if(p.x>19.8&&p.x<23.2&&p.z>30.&&p.z<31.5&&p.y<2.2) return 0.; return 1.; }
 vec4 giE(vec3 p, vec3 n, vec3 env){
   p+=n*.17; if(p.x>-3.86&&p.x<-.54&&p.z>-17.16&&p.z<-13.04&&p.y>.1&&p.y<2.96-abs(p.z+15.1)*.343){ p.y=clamp(p.y,.32,2.93-.30-abs(clamp(p.z,-16.88,-13.32)+15.1)*.343); p.x=clamp(p.x,-3.58,-.82); p.z=clamp(p.z,-16.88,-13.32); } vec3 sz=gSize, q=p-gMin; float zp=0.; if(p.z<gMin.z-1.){ q.z=p.z-gBox2.x; sz.z=gBox2.y; zp=gBox2.z; } vec3 e=min(q,sz-q); q/=sz; q.z=zp+q.z*sz.z*gBox2.w; float w=smoothstep(.1,.9,min(e.x,min(e.y+.6,e.z)));
   if(w<=0.) return vec4(env,1.);
@@ -40,10 +46,12 @@ export function giPatch(mat, o = {}) {
       : `radiance += getIBLRadiance( geometryViewDir, geometryNormal, material.roughness )*mix(1.,clamp(dot(eG.rgb,LU)/(dot(eE,LU)+1e-4)*1.15,0.,1.),eG.a);`);
     sh.fragmentShader = HLAV + (o.fHlava || '') + '\n' + sh.fragmentShader.replace('#include <lights_fragment_maps>', m).replace('#include <lights_fragment_begin>', THREE.ShaderChunk.lights_fragment_begin.replace('getPointLightInfo( pointLight, geometryPosition, directLight );', 'getPointLightInfo( pointLight, geometryPosition, directLight ); directLight.color*=step(-4.,vWP.x)*step(vWP.x,-.4)*step(-17.3,vWP.z)*step(vWP.z,-12.95);'));
     if (o.barva) sh.fragmentShader = sh.fragmentShader.replace('#include <map_fragment>', o.barva);
+    if (o.snih) sh.fragmentShader = sh.fragmentShader.replace('#include <alphatest_fragment>', `#include <alphatest_fragment>
+      float snK=0.; if(uRoc.z>.01){ vec3 sn=inverseTransformDirection(normalize(vNormal),viewMatrix); if(!gl_FrontFacing) sn=-sn; snK=smoothstep(.45,.75,sn.y)*uRoc.z*venku(vWP); diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.84,.88,.95),snK); }`).replace('#include <metalnessmap_fragment>', '#include <metalnessmap_fragment>\n metalnessFactor*=1.-snK;');
     if (o.emis) sh.fragmentShader = sh.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n' + o.emis);
     if (o.oboustr) sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_begin>', 'float faceDirection=1.; vec3 normal=normalize(vNormal); vec3 nonPerturbedNormal=normal;');
   };
-  mat.customProgramCacheKey = () => (o.klic || '') + (o.uvnitr ? 'u' : 'v');
+  mat.customProgramCacheKey = () => (o.klic || '') + (o.uvnitr ? 'u' : 'v') + (o.snih ? 's' : '');
   return mat;
 }
 
@@ -54,7 +62,7 @@ export function vytvorMaterialy(load, aniso) {
   const M = (tex, m, o = {}) => {
     const { u, nor = 1, bezMapy, rm, ...p } = o; const par = { roughness: 1, metalness: 0, ...p };
     if (tex) { const s = sada(tex); if (!bezMapy) par.map = s.map; par.normalMap = s.normalMap; par.normalScale = new THREE.Vector2(nor, nor); if (rm !== 0) par.roughnessMap = s.arm; }
-    const mt = giPatch(new THREE.MeshStandardMaterial(par), { uvnitr: u }); mt.userData.m = m; mt.userData.uvnitr = !!u; return mt;
+    const mt = giPatch(new THREE.MeshStandardMaterial(par), { uvnitr: u, snih: !u && !p.transparent }); mt.userData.m = m; mt.userData.uvnitr = !!u; return mt;
   };
   const U = { u: 1 };
   const X = {
@@ -73,7 +81,7 @@ export function vytvorMaterialy(load, aniso) {
   };
   // dřevodomek: dřevo přímo z fotek chaty (6 prken = 0,828 m)
   const ph = load('assets/tex/srub_diff.webp'), pn = load('assets/tex/srub_nor.webp'); for (const t of [ph, pn]) { t.wrapS = THREE.MirroredRepeatWrapping; t.wrapT = THREE.RepeatWrapping; t.anisotropy = aniso; t.repeat.set(.828 / 2.4, 1); } ph.colorSpace = THREE.SRGBColorSpace;
-  const W = (c, u, o = {}) => { const m = giPatch(new THREE.MeshStandardMaterial({ map: ph, normalMap: pn, normalScale: new THREE.Vector2(.5, .5), color: c, roughness: .55, ...o }), { uvnitr: u }); m.userData = { m: .828, uvnitr: !!u }; return m; };
+  const W = (c, u, o = {}) => { const m = giPatch(new THREE.MeshStandardMaterial({ map: ph, normalMap: pn, normalScale: new THREE.Vector2(.5, .5), color: c, roughness: .55, ...o }), { uvnitr: u, snih: !u }); m.userData = { m: .828, uvnitr: !!u }; return m; };
   X.srubVen = W(new THREE.Color(1.35, .92, .5)); X.srubIn = W(new THREE.Color(1.3, 1.32, 1.15), 1); X.srubStrop = W(new THREE.Color(1.2, 1.12, .92), 1); X.srubLem = W(new THREE.Color(1.6, 1.15, .62)); X.borovice = W(new THREE.Color(1.75, 1.95, 2.3), 1); X.srubTma = W(new THREE.Color(.35, .22, .12));
   X.lino = M('obklad', 1.9, { ...U, nor: .35, color: '#8b93a2', roughness: .75 }); X.sediDub = M('drevo', 1.1, { ...U, color: '#b9b4ae', roughness: .6 }); X.klink = M('beton', .9, { color: '#e2e0d9', nor: .7 }); X.klink2 = M('beton', .9, { color: '#c2c1ba', nor: .7 }); X.klink3 = M('beton', .9, { color: new THREE.Color(1.35, 1.35, 1.33), nor: .7 }); X.obrubnik = M('beton', 1, { color: '#d5d2ca', nor: .6 }); X.pisek = M('sterk', .7, { color: '#b9ad97' });
   X.okapC = M(null, 1, { color: '#1a1b1d', roughness: .45, side: THREE.DoubleSide }); X.vinova = M('latka', .35, { ...U, color: '#8a2f3c', nor: 1.4 });
