@@ -37,4 +37,20 @@ fi
 git push -u origin main
 git tag -f "v$VERZE" >/dev/null
 git push origin "v$VERZE"
-echo "Verze $VERZE odeslána. Balíčky budou za několik minut na https://github.com/krovak1/zahrada/releases"
+echo "Verze $VERZE odeslána. GitHub teď sestavuje deb, rpm a exe, trvá to asi 5 minut."
+
+# počkat, až se vydání objeví, a otevřít ho
+STRANKA="https://github.com/krovak1/zahrada/releases/tag/v$VERZE"
+command -v curl >/dev/null || { echo "$STRANKA"; exit 0; }
+for _ in $(seq 60); do
+  if curl -fsIL -o /dev/null "https://github.com/krovak1/zahrada/releases/download/v$VERZE/dum-na-louce-$VERZE-setup.exe" 2>/dev/null; then
+    echo "Hotovo: $STRANKA"
+    xdg-open "$STRANKA" >/dev/null 2>&1 || true
+    exit 0
+  fi
+  printf '.'
+  sleep "${CEKANI:-15}"
+done
+echo
+echo "Balíčky se zatím neobjevily, podívej se na https://github.com/krovak1/zahrada/actions"
+exit 1
