@@ -75,6 +75,7 @@ async function start() {
   Object.assign(C0, { scena, GL, mats, S, gi, kam, zemPod, vytlac, stromy: sad, poz: () => rezim == 'fps' ? chod : { x: kam.position.x, y: kam.position.y - 1.6, z: kam.position.z }, pohled: () => ({ x: -Math.sin(chod.yaw), z: -Math.cos(chod.yaw) }), jeVecer: () => vecer, bublina, kosik, otevriPro, vyskaDesky, lehke: KV.lo, jizda: null, ven: 0, pohledNa: y => { chod.yaw = y; chod.pit = -.12; } });
   C0.zivot = zivot = await vytvorZivot(C0); funkce = vytvorFunkce(C0); baliky(C0); traktor = vytvorTraktor(C0); cile = [...zivot.veci, ...funkce.veci, ...traktor.veci];
   await new Promise(f => spr.itemsLoadedCheck ? f() : setTimeout(f, 60));
+  $('#stav').textContent = mobil ? 'Připravuji scénu, na telefonu to poprvé chvíli trvá' : 'Připravuji scénu'; await new Promise(f => setTimeout(f, 80));
   nastavDobu(); ctl = new OrbitControls(kam, plat); ctl.target.set(3.7, 2.2, 4.2); ctl.enableDamping = true; ctl.maxDistance = 140; ctl.minDistance = 2; ctl.enabled = false; ctl.zoomSpeed = .8; ctl.maxPolarAngle = Math.PI * .495;
   velikost(); addEventListener('resize', velikost);
   bezi = true; nastavRezim('kamera'); kam.position.set(17, 6.2, -12.5); ctl.update();
