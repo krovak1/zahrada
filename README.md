@@ -45,8 +45,8 @@ Světlo uvnitř je předpočítané v `assets/gi.bin`. Po přesunu zdí se samo 
 
 Hotové ke stažení jsou v [Releases](https://github.com/krovak1/zahrada/releases). Sestaví je GitHub sám po nahrání značky `v*`.
 
-- `./vse.sh` nahraje změny na GitHub
-- `./vse.sh 1.0.1` nahraje změny a vydá novou verzi, balíčky se pak objeví v Releases
+- `./vse.sh` nahraje změny a vydá novou verzi, číslo si zvýší samo
+- `./vse.sh 1.1.0` totéž s vlastním číslem verze
 - Sestavení u sebe: `electron/sestav.sh` (deb, rpm) nebo `electron\sestav.bat` (exe), je potřeba Node.js
 
 ## Zdroje
