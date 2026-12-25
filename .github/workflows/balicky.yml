@@ -57,5 +57,9 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with: { path: b, merge-multiple: true }
-      - run: gh release create "$GITHUB_REF_NAME" $(find b -name '*.deb' -o -name '*.rpm' -o -name '*.exe') --title "Dům na louce ${GITHUB_REF_NAME#v}" --notes "Fedora: rpm, Ubuntu a Debian: deb, Windows: setup.exe"
+      - name: Vydat
+        run: |
+          find b -name '*.deb' -o -name '*.rpm' -o -name '*-setup.exe' > soubory.txt
+          cat soubory.txt
+          xargs gh release create "$GITHUB_REF_NAME" --title "Dům na louce ${GITHUB_REF_NAME#v}" --notes "Fedora: rpm. Ubuntu a Debian: deb. Windows: setup.exe." < soubory.txt
         env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
