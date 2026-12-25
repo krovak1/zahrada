@@ -1,0 +1,48 @@
+// Rostliny na záhonech, ovoce na stromech, rákos a jezírko.
+import * as THREE from 'three';
+import { giPatch } from './materialy.js';
+import { rozmisti, vyska, rnd } from './krajina.js';
+import { zahony, JEZERO } from './zahrada.js';
+const P = -.2 + .24, M4 = THREE.Matrix4;
+const barva = (h, r = .4, o = {}) => giPatch(new THREE.MeshStandardMaterial({ color: h, roughness: r, ...o }), { klic: 'b' });
+const instance = (g, m, ms, stin = false) => { const im = new THREE.InstancedMesh(g, m, ms.length), q = new THREE.Quaternion(), X = new M4(); ms.forEach((p, i) => { q.setFromEuler(new THREE.Euler(p.n || 0, p.r || 0, 0)); X.compose(new THREE.Vector3(p.x, p.y, p.z), q, new THREE.Vector3().setScalar(p.s || 1)); im.setMatrixAt(i, X); if (p.c) im.setColorAt(i, new THREE.Color(p.c)); }); im.castShadow = stin; im.receiveShadow = true; im.computeBoundingSphere(); return im; };
+
+export async function zasad(scena, nacti) {
+  const r = rnd(31), out = { jahody: [] }, cekej = [], roz = (n, ms, o) => cekej.push(nacti(n).then(g => scena.add(rozmisti(g, ms, o))));
+  const listy = [], lis2 = [], kv = { muskat: [], periwinkle_plant_04: [], dandelion_01_c: [], periwinkle_plant_06: [] }, plod = [], raj = [], sal = [];
+  for (const [a, c, d, e, co] of zahony) {
+    const mr = (nx, nz, f) => { for (let i = 0; i < nx; i++) for (let j = 0; j < nz; j++) f(a + .16 + (d - a - .32) * (nx > 1 ? i / (nx - 1) : .5) + (r() - .5) * .08, c + .18 + (e - c - .36) * j / (nz - 1) + (r() - .5) * .08); };
+    if (co == 'jahody') mr(4, 9, (x, z) => { for (let k = 0; k < 4; k++) listy.push({ x: x + (r() - .5) * .2, y: P, z: z + (r() - .5) * .18, r: r() * 6.3, s: 1.15 + r() * .5 }); for (let k = 0; k < 3; k++) { const f = r() * 6.3, q = .07 + r() * .07; plod.push({ x: x + Math.cos(f) * q, y: P + .028 + r() * .05, z: z + Math.sin(f) * q, r: r() * 6.3, n: 2.6 + r() * .8, s: .8 + r() * .5 }); } });
+    if (co == 'kvetiny') mr(8, 17, (x, z) => { const k = ['muskat', 'periwinkle_plant_04', 'dandelion_01_c'][Math.floor(r() * 3)]; kv[k].push({ x, y: P - .01, z, r: r() * 6.3, s: (k[0] == 'd' ? 1.7 : 1.15) + r() * .5 }); });
+    if (co == 'kvetiny2') mr(8, 17, (x, z) => { const k = z < (c + e) / 2 ? 'periwinkle_plant_06' : 'muskat'; kv[k].push({ x, y: P - .01, z, r: r() * 6.3, s: 1.5 + r() * .5 }); });
+    if (co == 'salat') mr(3, 7, (x, z) => sal.push({ x, y: P, z, r: r() * 6.3, s: .8 + r() * .5, c: r() < .3 ? '#8a5a62' : '#a7cf5a' }));
+    if (co == 'rajcata') for (let i = 0; i < 4; i++) for (const s of [0, 1]) for (let k = 0; k < 13; k++) { const x = 8.8 + s * .6, z = -9.5 + i * .65, y = P + .06 + k * .083; lis2.push({ x: x + (r() - .5) * .12, y, z: z + (r() - .5) * .12, r: r() * 6.3, s: 1.75 - k * .055 }); if (k > 2) for (let q = 0; q < 2; q++) { const f = r() * 6.3; raj.push({ x: x + Math.cos(f) * .11, y: y + .05, z: z + Math.sin(f) * .11, s: .8 + r() * .5, c: r() < .75 ? '#d3301f' : '#7fa03c' }); } }
+  }
+  roz('celandine_01_e', listy, { stin: false }); roz('celandine_01_a', lis2, { stin: false }); for (const k in kv) if (kv[k].length) roz(k, kv[k], { stin: false, vitr: .004 });
+  { const g = new THREE.SphereGeometry(.017, 12, 10), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i); const f = y > 0 ? 1 - y / .017 * .75 : 1; p.setX(i, p.getX(i) * f); p.setZ(i, p.getZ(i) * f); p.setY(i, y * 1.35); } g.computeVertexNormals(); out.jahodyMesh = instance(g, barva('#d11a22', .3), plod); scena.add(out.jahodyMesh); }
+  scena.add(instance(new THREE.SphereGeometry(.032, 14, 10), barva('#ffffff', .22), raj));
+  { const gs = [], pos = [], nor = [], idx = []; for (let k = 0; k < 14; k++) { const f = k * 2.4, l = .06 + k * .006, up = .11 - k * .006, i0 = pos.length / 3; for (let u = 0; u < 5; u++) for (let v = 0; v < 4; v++) { const s = (u / 4 - .5) * 1.7, t = v / 3, rr = .012 + l * t, w = f + s * (.5 + .5 * t); pos.push(Math.cos(w) * rr, up * Math.sin(t * 1.5) + .012 * Math.sin(u * 3 + v * 2 + k), Math.sin(w) * rr); } for (let u = 0; u < 4; u++) for (let v = 0; v < 3; v++) { const q = i0 + u * 4 + v; idx.push(q, q + 1, q + 4, q + 1, q + 5, q + 4); } } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals(); scena.add(instance(g, barva('#ffffff', .6, { side: THREE.DoubleSide }), sal)); }
+  await Promise.all(cekej); return out;
+}
+
+export const DRUHY = { jablko: { nazev: 'jablko', mn: 'jablka', barvy: ['#c8322a', '#d9a63a', '#b7282b'], r: .042, n: 46 }, hruska: { nazev: 'hrušku', mn: 'hrušky', barvy: ['#c9bf4a', '#b5b03e'], r: .04, n: 40, tvar: 1 }, tresen: { nazev: 'třešně', mn: 'třešně', barvy: ['#8e0f1c', '#b3182a'], r: .016, n: 110, par: 1 }, svestka: { nazev: 'švestku', mn: 'švestky', barvy: ['#3a2a5c', '#4a3570'], r: .023, n: 80, tvar: 2 } };
+// strom: {x,z,r,s,druh}
+export function ovoce(scena, stromy, body, mnoz = 1) {
+  const r = rnd(5); for (const d in DRUHY) { const D = DRUHY[d], ms = [], st = []; for (const t of stromy) if (t.druh == d) { const c = Math.cos(t.r), s = Math.sin(t.r); for (let i = 0; i < D.n * mnoz; i++) { const b = body[Math.floor(r() * body.length)], x = t.x + (b[0] * c + b[2] * s) * t.s, z = t.z + (-b[0] * s + b[2] * c) * t.s, y = t.y + b[1] * t.s, c2 = D.barvy[Math.floor(r() * D.barvy.length)], q = { x, y: y - .1, z, r: r() * 6.3, n: (r() - .5) * .4, s: .85 + r() * .3, c: c2 }; ms.push(q); if (D.par) ms.push({ ...q, x: x + .028, y: y - .115 }); st.push(q); } if (d == 'jablko' || d == 'svestka') for (let i = 0; i < 7; i++) { const f = r() * 6.3, q = .5 + r() * 1.6, x = t.x + Math.cos(f) * q, z = t.z + Math.sin(f) * q; ms.push({ x, y: vyska(x, z) + D.r * .8, z, r: r() * 6.3, n: r() * 3, s: 1, c: D.barvy[0] }); } }
+    if (!ms.length) continue; let g = new THREE.SphereGeometry(D.r, 14, 10); const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i) / D.r, rr = Math.hypot(p.getX(i), p.getZ(i)) / D.r; if (D.tvar == 1) { const f = y > 0 ? 1 - .48 * y * y : 1.05; p.setX(i, p.getX(i) * f); p.setZ(i, p.getZ(i) * f); p.setY(i, y * D.r * (y > 0 ? 1.65 : 1)); } else if (D.tvar == 2) p.setY(i, y * D.r * 1.35); else p.setY(i, y * D.r * .92 - (y > 0 ? .3 * D.r * Math.max(0, .5 - rr) : 0)); } g.computeVertexNormals(); scena.add(instance(g, barva('#ffffff', .32), ms)); }
+}
+
+export function jezirko(scena, gi) {
+  const J = JEZERO, g = new THREE.CircleGeometry(1, 64); g.rotateX(-Math.PI / 2); g.scale(J.rx * 1.02, 1, J.rz * 1.02);
+  const m = new THREE.MeshStandardMaterial({ color: '#5a5a2a', roughness: .06, metalness: 0, transparent: true, opacity: .9 });
+  giPatch(m, { klic: 'voda', vert: '', fHlava: 'uniform float uCas; varying vec2 vQ;', vHlava: 'varying vec2 vQ;', barva: 'diffuseColor.rgb*=mix(.7,1.25,.5+.5*sin(vWP.x*1.7+sin(vWP.z*2.3)));' });
+  const ob = m.onBeforeCompile; m.onBeforeCompile = s => { ob(s); s.fragmentShader = s.fragmentShader.replace('#include <normal_fragment_maps>', `{ vec2 p=vWP.xz; float t=uCas; vec2 n=vec2(cos(p.x*5.+t*1.1+sin(p.y*3.))+.6*cos(p.x*11.-t*1.7+p.y*4.),cos(p.y*6.-t*.9+sin(p.x*2.6))+.6*cos(p.y*13.+t*1.5-p.x*5.))*.022; normal=normalize((viewMatrix*vec4(normalize(vec3(n.x,1.,n.y)),0.)).xyz); }`); };
+  const w = new THREE.Mesh(g, m); w.position.set(J.x, J.y, J.z); w.receiveShadow = true; w.renderOrder = 2; scena.add(w);
+  // orobinec
+  const r = rnd(9), pos = [], uv = [], idx = [], N = 4; for (let b = 0; b < 7; b++) { const f = r() * 6.3, a = r() * 6.3, h = 1.1 + r() * .8, k = r() * .5, i0 = pos.length / 3, ox = (r() - .5) * .16, oz = (r() - .5) * .16; for (let s = 0; s <= N; s++) { const t = s / N, q = k * t * t * t, wd = .012 * (1 - t * .7); for (const e of [-1, 1]) { pos.push(ox + Math.cos(a) * q + Math.cos(f) * wd * e, h * t * (1 - .12 * t * k), oz + Math.sin(a) * q + Math.sin(f) * wd * e); uv.push(t, 0); } } for (let s = 0; s < N; s++) { const p = i0 + s * 2; idx.push(p, p + 1, p + 2, p + 1, p + 3, p + 2); } }
+  const rg = new THREE.BufferGeometry(); rg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); rg.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); rg.setIndex(idx); rg.computeVertexNormals(); const nn = rg.attributes.normal; for (let i = 0; i < nn.count; i++) nn.setXYZ(i, nn.getX(i) * .4, .8, nn.getZ(i) * .4);
+  const rm = new THREE.MeshStandardMaterial({ color: '#ffffff', side: THREE.DoubleSide, roughness: .7 }); giPatch(rm, { klic: 'rakos', oboustr: 1, vHlava: 'uniform float uCas; varying float vT;', vert: 'vT=uv.x; { vec3 ip=instanceMatrix[3].xyz; float a=sin(uCas*1.1+ip.x*1.3)+.5*sin(uCas*2.3+ip.z*2.); transformed.x+=a*.07*vT*vT; transformed.z+=a*.03*vT*vT; }', fHlava: 'varying float vT;', barva: 'diffuseColor.rgb*=mix(vec3(.10,.13,.03),vec3(.27,.36,.09),vT);' });
+  const ms = []; while (ms.length < 210) { const a = 2.6 + r() * 2.9, q = .62 + r() * .42, x = J.x + Math.cos(a) * J.rx * q, z = J.z + Math.sin(a) * J.rz * q; ms.push({ x, y: Math.max(vyska(x, z), J.y - .3), z, r: r() * 6.3, s: .75 + r() * .45 }); } scena.add(instance(rg, rm, ms, false));
+  const pal = ms.filter((_, i) => i % 3 == 0).map(p => ({ ...p, y: p.y + 1.35 * p.s, s: 1 })); scena.add(instance(new THREE.CapsuleGeometry(.014, .12, 4, 8), barva('#4a2a16', .95), pal)); scena.add(instance(new THREE.CylinderGeometry(.004, .005, 1.35, 5).translate(0, -.68, 0), barva('#6f7a35', .8), pal));
+  const lek = []; for (let i = 0; i < 26; i++) { const a = -.6 + r() * 2.6, q = .3 + r() * .5; lek.push({ x: J.x + Math.cos(a) * J.rx * q, y: J.y + .006 + i * .0002, z: J.z + Math.sin(a) * J.rz * q, r: r() * 6.3, s: .8 + r() * .7 }); } const lg = new THREE.CircleGeometry(.13, 20, .25, 5.8); lg.rotateX(-Math.PI / 2); scena.add(instance(lg, barva('#4f7a2c', .4), lek));
+}

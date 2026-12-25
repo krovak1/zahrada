@@ -1,0 +1,61 @@
+name: Balíčky
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update && sudo apt-get install -y rpm xvfb
+      - name: Sestavit deb a rpm
+        run: ./electron/sestav.sh
+        env: { GH_TOKEN: '' }
+      - name: Nainstalovat a spustit
+        run: |
+          sudo apt-get install -y ./electron/vystup/*.deb
+          timeout 300 xvfb-run -a -s "-screen 0 1440x860x24" dum-na-louce --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --test-snimek 2>&1 | tee beh.txt
+          grep VYSLEDEK beh.txt
+        env: { TEST_SNIMEK: '${{ github.workspace }}/linux.png' }
+      - uses: actions/upload-artifact@v4
+        with: { name: linux, path: "electron/vystup/*.deb\nelectron/vystup/*.rpm\nlinux.png", if-no-files-found: error }
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Sestavit exe
+        shell: cmd
+        run: electron\sestav.bat < nul
+      - name: Nainstalovat a spustit
+        shell: pwsh
+        run: |
+          $i = Get-Item electron/vystup/*-setup.exe
+          $p = Start-Process $i.FullName -ArgumentList '/S' -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "Instalátor skončil s kódem $($p.ExitCode)" }
+          $a = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter 'Dum na louce.exe' | Select-Object -First 1
+          if (-not $a) { throw 'Aplikace po instalaci chybí' }
+          $a.FullName
+          $q = Start-Process $a.FullName -ArgumentList '--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--test-snimek' -PassThru -RedirectStandardOutput beh.txt
+          if (-not $q.WaitForExit(300000)) { $q.Kill() }
+          Get-Content beh.txt
+          if (-not (Test-Path $env:TEST_SNIMEK)) { throw 'Hra se nespustila' }
+        env: { TEST_SNIMEK: '${{ github.workspace }}\windows.png' }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: windows, path: "electron/vystup/*-setup.exe\nwindows.png" }
+  vydani:
+    needs: [linux, windows]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: b, merge-multiple: true }
+      - run: gh release create "$GITHUB_REF_NAME" $(find b -name '*.deb' -o -name '*.rpm' -o -name '*.exe') --title "Dům na louce ${GITHUB_REF_NAME#v}" --notes "Fedora: rpm, Ubuntu a Debian: deb, Windows: setup.exe"
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }

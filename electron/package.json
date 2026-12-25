@@ -1,0 +1,92 @@
+{
+  "name": "dum-na-louce",
+  "productName": "Dum na louce",
+  "version": "1.0.0",
+  "description": "Dům, chata a zahrada na louce ve 3D",
+  "main": "main.js",
+  "author": "Marek Chromý <krovak1@users.noreply.github.com>",
+  "homepage": "https://github.com/krovak1/zahrada",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "linux": "electron-builder --linux deb rpm --x64",
+    "windows": "electron-builder --win nsis --x64"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "cz.krovak1.dumnalouce",
+    "files": [
+      "main.js",
+      "icon.png",
+      "web/**/*"
+    ],
+    "electronLanguages": [
+      "cs",
+      "en-US"
+    ],
+    "directories": {
+      "output": "vystup",
+      "buildResources": "build"
+    },
+    "artifactName": "dum-na-louce-${version}-${arch}.${ext}",
+    "linux": {
+      "target": [
+        "deb",
+        "rpm"
+      ],
+      "icon": "build/icons",
+      "category": "Game",
+      "executableName": "dum-na-louce",
+      "synopsis": "3D prohlídka domu na louce",
+      "desktop": {
+        "entry": {
+          "Name": "Dům na louce",
+          "Comment": "Dům, chata a zahrada ve 3D",
+          "Keywords": "dům;chata;3D;prohlídka;",
+          "StartupWMClass": "dum-na-louce"
+        }
+      },
+      "syncDesktopName": true
+    },
+    "deb": {
+      "packageCategory": "games",
+      "priority": "optional"
+    },
+    "rpm": {
+      "packageCategory": "Amusements/Games",
+      "fpm": [
+        "--rpm-rpmbuild-define=_build_id_links none"
+      ]
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerLanguages": [
+        "cs_CZ",
+        "en_US"
+      ],
+      "language": "1029",
+      "shortcutName": "Dům na louce",
+      "uninstallDisplayName": "Dům na louce",
+      "artifactName": "dum-na-louce-${version}-setup.${ext}"
+    },
+    "publish": null
+  },
+  "desktopName": "dum-na-louce.desktop",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/krovak1/zahrada.git"
+  }
+}
