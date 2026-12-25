@@ -17,7 +17,7 @@ fi
 [ -z "$VERZE" ] || [[ "$VERZE" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Verze musí vypadat jako 1.0.1"; exit 1; }
 git add -A
 git diff --cached --quiet || git commit -q -m "Úpravy $(date +%Y-%m-%d)"
-if git ls-remote --exit-code origin main >/dev/null 2>&1; then git pull -q --rebase origin main; fi
+if git ls-remote --exit-code origin main >/dev/null 2>&1; then git pull -q --rebase -X theirs origin main; fi
 
 vydana() { git ls-remote --exit-code --tags origin "refs/tags/v$1" >/dev/null 2>&1; }
 TED=$(sed -n -E 's/^ *"version": "([^"]+)".*/\1/p' electron/package.json | head -1)
