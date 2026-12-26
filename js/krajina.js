@@ -91,12 +91,12 @@ export function trava(pocet, okno, vyskaSt, sirka, stebel, vnitrni = 0) {
   g.setAttribute('ofs', new THREE.InstancedBufferAttribute(o, 4)); g.instanceCount = pocet;
   const m = new THREE.MeshStandardMaterial({ roughness: .75, side: THREE.DoubleSide }); m.defines = { USE_UV: '' };
   giPatch(m, { klic: 'trava' + vnitrni, oboustr: 1,
-    vHlava: ROC + `attribute vec4 ofs; attribute vec2 zak; uniform vec3 uKam; uniform float uCas; varying vec2 vT; varying vec2 vP; ${G_VYSKA}${G_PL}`,
+    vHlava: ROC + `attribute vec4 ofs; attribute vec2 zak; uniform vec3 uKam; uniform float uCas; uniform float uVitr; varying vec2 vT; varying vec2 vP; ${G_VYSKA}${G_PL}`,
     vert: `{ float W=${okno.toFixed(1)}; vec2 c=uKam.xz-W*.5; vec2 b=c+mod(ofs.xy-c,W); float d=length(b-uKam.xz);
       float vid=(1.-smoothstep(W*.36,W*.5,d))*${vnitrni ? `smoothstep(${(vnitrni * .30).toFixed(1)},${(vnitrni * .44).toFixed(1)},d)` : '1.'}; float ca=cos(ofs.z),sa=sin(ofs.z); vec3 t=position; t.xz=mat2(ca,sa,-sa,ca)*t.xz;
       vec2 wp=b+t.xz; vec2 zp=b+mat2(ca,sa,-sa,ca)*zak; float v=volno(zp)*vid; float sc=ofs.w*(.75+.6*nz(b*.13))*v*(1.+1.6*pole(b))*(1.-vyb(b)*(ofs.w<1.12?1.:.45))*(1.-.62*uRoc.z); float h=uv.x;
       float vi=sin(uCas*1.5+wp.x*.35+wp.y*.22)*.5+sin(uCas*3.1+wp.x*1.1-wp.y*.8)*.22+nz(wp*.16+uCas*.55)*1.3;
-      vec2 oh=normalize(vec2(.8,.45))*vi*h*h*.10*(position.y/.25+.3);
+      vec2 oh=normalize(vec2(.8,.45))*(vi*min(uVitr,2.2)+(uVitr-1.)*.9)*h*h*.10*(position.y/.25+.3);
       transformed=vec3(wp.x+oh.x*sc,vyska(wp)-.015+t.y*sc-dot(oh,oh)*.4,wp.y+oh.y*sc); if(sc<.12) transformed=vec3(wp.x,vyska(wp)-.06,wp.y); vT=uv; vP=wp; }`,
     fHlava: `#define uRocT uRoc
 varying vec2 vT; varying vec2 vP; uniform vec3 uSlunce; uniform vec3 uSlBarva; ${G_PL}`,
@@ -109,7 +109,7 @@ export function rozmisti(gltf, mista, o = {}) { // instancované modely
   const gr = new THREE.Group(), q = new THREE.Quaternion(), M = new THREE.Matrix4(); gltf.scene.updateMatrixWorld(true);
   gltf.scene.traverse(n => { if (!n.isMesh) return; const mt = n.material.clone(), list = n.material.name === 'leaves'; mt.metalness = 0;
     if (list) { mt.side = THREE.DoubleSide; mt.alphaTest = .4; mt.transparent = false; mt.roughness = .7; if (o.ton) mt.color.set(o.ton); }
-    giPatch(mt, { klic: 'inst' + list + (o.vitr || 0) + (o.opad || ''), oboustr: list, vHlava: 'uniform float uCas;', vert: o.vitr && list ? `{ vec3 ip=instanceMatrix[3].xyz; float a=uCas*1.3+ip.x+position.y*.7; transformed+=vec3(sin(a+position.x*2.),sin(a*1.7+position.z*3.)*.5,cos(a*.9+position.z*2.))*${o.vitr.toFixed(3)}; }` : '',
+    giPatch(mt, { klic: 'inst' + list + (o.vitr || 0) + (o.opad || ''), oboustr: list, vHlava: 'uniform float uCas; uniform float uVitr;', vert: o.vitr && list ? `{ vec3 ip=instanceMatrix[3].xyz; float a=uCas*1.3+ip.x+position.y*.7; transformed+=vec3(sin(a+position.x*2.),sin(a*1.7+position.z*3.)*.5,cos(a*.9+position.z*2.))*uVitr*${o.vitr.toFixed(3)}; }` : '',
       fHlava: 'uniform vec3 uSlunce; uniform vec3 uSlBarva;', snih: !list, barva: list ? MIP + (o.opad ? '\n diffuseColor.rgb*=mix(vec3(1.),mix(vec3(2.3,1.15,.22),vec3(2.1,.62,.16),fract(vWP.x*.37+floor(vWP.z*.4)*.31)),uRoc.y); diffuseColor.rgb*=mix(vec3(1.),vec3(1.05,1.22,.8),uRoc.x);' : '\n diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.62,.67,.74),uRoc.z*.45);') : '', emis: list ? `{ vec3 vd=normalize(vWP-cameraPosition); totalEmissiveRadiance+=diffuseColor.rgb*uSlBarva*(.05+.25*pow(max(dot(vd,uSlunce),0.),3.)); }` : '' });
     const im = new THREE.InstancedMesh(n.geometry, mt, mista.length); mista.forEach((p, i) => { q.setFromEuler(new THREE.Euler(p.n || 0, p.r, 0)); M.compose(new THREE.Vector3(p.x, p.y, p.z), q, new THREE.Vector3().setScalar(p.s)); im.setMatrixAt(i, M.multiply(n.matrixWorld)); if (o.barvy) im.setColorAt(i, new THREE.Color(o.barvy[i % o.barvy.length])); });
     im.castShadow = o.stin !== false; im.receiveShadow = true; im.computeBoundingSphere(); im.name = 'inst'; if (list && o.opad) im.userData.opad = 1; gr.add(im); });

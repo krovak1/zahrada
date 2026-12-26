@@ -2,6 +2,8 @@
 import * as THREE from 'three';
 import { T } from './tvar.js';
 import { HVEZDY, ZPRAVY, SACHY } from './ukoly5.js';
+import { ZPRAVY6 } from './ukoly6.js';
+if (!ZPRAVY.vic) { ZPRAVY.vic = 1; ZPRAVY.push(...ZPRAVY6); }
 import { deska } from './sachy.js';
 import { JEZERO } from '../zahrada.js';
 import { Hudba } from '../hudba.js';

@@ -5,6 +5,7 @@ import { ukoly2 } from './ukoly2.js';
 import { ukoly3 } from './ukoly3.js';
 import { ukoly4, STRANY2 } from './ukoly4.js';
 import { ukoly5 } from './ukoly5.js';
+import { ukoly6, JMENA6, HLASY6, POPISY6, REC6, DRBY6 } from './ukoly6.js';
 import { HOVORY, REC_VIC, KECY_VIC } from './hovory.js';
 export const STRANY = [
   ['První lístek', 'Dvanáctého března. Dnes jsem na louce postavil první úl. Lidi z vesnice říkali, že na samotě mi budou k ničemu. Jenže včely vesnici nepotřebují. Potřebují lípu, ticho a někoho, kdo jim nebude překážet.'],
@@ -88,6 +89,7 @@ export function ukoly(R) {
   ...ukoly2(R),
   ...ukoly4(R),
   ...ukoly5(R),
+  ...ukoly6(R),
   ];
 }
 export const JMENA = { h: 'Hanka', t: 'Tereza', a: 'Anička', b: 'Paní Božena', v: 'Pan Vomáčka', r: 'Paní Růžičková', j: 'Ty', o: 'Josef', H: 'Hospodský Karel', S: 'Starosta Bláha', K: 'Kovář Matěj', L: 'Hajný Vávra', F: 'Farář Tomáš', P: 'Pošťák Vilém', J: 'Jana z koloniálu', U: 'Učitelka Eva', N: 'Babička Novotná', A2: 'Kuba', V2: 'Vojta', D: 'Doktorka Lenka', Z: 'Zubař Prokop', M: 'Fyzioterapeut Marek', E: 'Lékárnice Olga', C: 'Strážník Havel', I: 'Pokladní Nikola', X: 'Ondřej', Y: 'Helena', Q: 'Pán z Logis Parku', z3: 'Ztracený houbař', Ku: 'Pan Kučera', Kv: 'Paní Kučerová', Mr: 'Maruška', Lo: 'Lojza', Dv: 'Pan Dvořák', Zd: 'Paní Zdena', Ja: 'Paní Jarmila', Be: 'Bětka', Ho: 'Honzík', To: 'Zedník Tonda', Kl: 'Klára', Al: 'Sestřička Alena', Fe: 'Ferda Žízeň', Mc: 'Paní Micková', De: 'Dežo Horváth', Il: 'Ilona Horváthová', Rz: 'Rozárka', Pa: 'Patrik' };
@@ -166,3 +168,4 @@ export const KECY = {
   r: [['Semínka mám čerstvá, slova stará.', 'Růže už pučí. Budou bílé, jako vždycky.'], ['Vezměte si jablko do stínu.', 'Dnes ráno jsem na louce slyšela včely až sem.'], ['V mlze vypadá váš včelín, jako by tam Josef pořád byl.', 'Prodávám dýně. Ne, Alžběta na prodej není.'], ['Mám tu termosku. Dáte si?', 'Sníh je papír, na který ještě nikdo nenapsal.']] };
 // velká zásoba řečí navíc je v hovory.js
 DRBY.push(...HOVORY); for (const k in REC_VIC) (REC[k] ||= []).push(...REC_VIC[k]); for (const k in KECY_VIC) KECY_VIC[k].forEach((L, i) => KECY[k][i].push(...L));
+Object.assign(JMENA, JMENA6); Object.assign(HLASY, HLASY6); Object.assign(POPISY, POPISY6); Object.assign(REC, REC6); DRBY.push(...DRBY6);

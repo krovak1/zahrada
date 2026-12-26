@@ -50,3 +50,5 @@ body.hraje #lista,body.hraje #napoveda,body.hraje #kosik,body.hraje #misto{displ
 @media(pointer:coarse){.r-kompas{width:84px;height:84px;top:166px;right:16px}.r-kompas i::before{border-bottom-width:28px;top:-28px}.r-kompas i::after{border-top-width:24px}.r-kompas b{padding-top:9px;font-size:12px}}@media(pointer:coarse) and (max-height:480px){.r-kompas{top:64px;right:320px}}
 
 .papir .m-odm{color:#7a4a12}
+.papir .m-pod{font-size:18px!important;margin:.35em 0;padding-left:14px;border-left:3px solid #b98a3a}
+.papir .m-pod.pryc{opacity:.45;text-decoration:line-through}

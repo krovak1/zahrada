@@ -6,7 +6,7 @@ import { VNITRKY } from './vesnice.js';
 export const gi = {
   gDenR: { value: null }, gDenG: { value: null }, gDenB: { value: null }, gLamR: { value: null }, gLamG: { value: null }, gLamB: { value: null },
   gMin: { value: new THREE.Vector3() }, gSize: { value: new THREE.Vector3(1, 1, 1) }, gDen: { value: new THREE.Vector3(1, 1, 1) }, gLampa: { value: 0 },
-  gBox2: { value: new THREE.Vector4(-999, 1, 0, 1) }, gEnv: { value: 0 }, gRef: { value: 1 }, uCas: { value: 0 }, uKam: { value: new THREE.Vector3() }, uSlunce: { value: new THREE.Vector3(0, 1, 0) }, uSlBarva: { value: new THREE.Color(0, 0, 0) },
+  gBox2: { value: new THREE.Vector4(-999, 1, 0, 1) }, gEnv: { value: 0 }, gRef: { value: 1 }, uCas: { value: 0 }, uVitr: { value: 1 }, uKam: { value: new THREE.Vector3() }, uSlunce: { value: new THREE.Vector3(0, 1, 0) }, uSlBarva: { value: new THREE.Color(0, 0, 0) },
   uRoc: { value: new THREE.Vector4(0, 0, 0, 0) }, // jaro, podzim, sníh, mokro
   uVes: { value: 1.5 }, uPoleM: { value: (() => { const t = new THREE.DataTexture(new Uint8Array(4), 1, 1); t.needsUpdate = true; return t; })() }, uPoleZ: { value: new THREE.Vector4(0, 0, 0, 0) }, // zapnuto, vzrůst, zralost
 };

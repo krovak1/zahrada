@@ -30,6 +30,16 @@ Soubor `index.html` nejde otevřít přímo, prohlížeč mu bez lokálního ser
 
 Hra se ukládá sama při spaní, po úkolech a každých 25 vteřin. K tomu má pět ručních pozic (Esc, Uložit hru). Čas běží, ale nic neuvadne ani neumře. Další den začne, když jdeš spát do chaty nebo do ložnice.
 
+## Temná strana
+
+Vedle hodných úkolů má Lipová i druhou tvář: vloupání, hořící stohy, podvodník s hrnci, pytlák, vichřice a jeden pád z rozhledny, který nebyl nehoda. Hrdina bývá na místě první, a proto z něj nakonec bude pomocník vyšetřovatele.
+
+- Stopy a výpovědi se zapisují do menu, záložka Zápisky, část Spisy.
+- Tyhle úkoly nepropadnou s koncem ročního období.
+- Puška se doma zamyká do skříně v chatě. Mimo les se dá vystřelit jen do vzduchu, když venku chodí zloděj.
+- Po případu s rozhlednou zadává strážník Havel jeden drobný případ denně.
+- V noci se občas ozve zloděj, požár nebo bouřka.
+
 ## Dabing
 
 Repliky namluví české hlasy Edge TTS (Antonín a Vlasta, postavy se liší výškou a rychlostí). Je potřeba internet a Python 3.
@@ -67,6 +77,7 @@ Večer jdou lidé domů a slepice do kurníku.
 - `js/funkce.js`: skříně, voda, kamna, hrnky, sbírání
 - `js/zvuky.js`: zvuky, všechny se počítají za běhu
 - `js/rpg/ukoly.js`: příběh, úkoly a všechny rozhovory
+- `js/rpg/ukoly6.js`, `js/rpg/temno.js`: temná strana (texty, stopy a místa; oheň, bouře, zloděj, spisy)
 - `js/rpg/stav.js`: věci, ceny, dovednosti, uložená hra
 - `js/rpg/prace.js`: záhony, listí, kolečko, opravy, rybaření; `pole.js`, `vcely.js`, `drevo.js` totéž pro pole, včely, dřevo a dílnu
 - `js/rpg/naradi.js`: ruce a nářadí; `svet.js` počasí a roční období; `menu.js` velké menu
