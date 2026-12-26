@@ -1,9 +1,9 @@
 // Hodiny, počasí, roční období, částice.
 import * as THREE from 'three';
 import { OBDOBI } from './stav.js';
-// kolik vteřin trvá herní hodina; volí se v nastavení
-export const Tempo = { get hod() { try { return Math.min(300, Math.max(30, +localStorage.getItem('dum-den') || 106)); } catch { return this.v || 106; } }, set hod(v) { this.v = v; try { localStorage.setItem('dum-den', v); } catch { } } };
-let HOD = Tempo.hod; export const nastavTempo = v => { HOD = Tempo.hod = v; };
+// délka herního dne od sedmi do půlnoci ve skutečných minutách; volí se v nastavení
+export const Tempo = { get den() { try { return Math.min(60, Math.max(20, +localStorage.getItem('dum-den') || 30)); } catch { return this.v || 30; } }, set den(v) { this.v = v; try { localStorage.setItem('dum-den', v); } catch { } } };
+const hodina = m => m * 60 / 17; let HOD = hodina(Tempo.den); export const nastavTempo = m => { Tempo.den = m; HOD = hodina(m); };
 export function vytvorSvet(R) {
   const { C } = R, { scena, gi, slunce } = C, s = () => R.s, up = [];
   /* částice: hrudky, třísky, listí; a obláčky kouře */
