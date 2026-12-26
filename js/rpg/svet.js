@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { OBDOBI } from './stav.js';
 // kolik vteřin trvá herní hodina; volí se v nastavení
-export const Tempo = { get hod() { try { return Math.min(120, Math.max(30, +localStorage.getItem('dum-tempo') || 60)); } catch { return this.v || 60; } }, set hod(v) { this.v = v; try { localStorage.setItem('dum-tempo', v); } catch { } } };
+export const Tempo = { get hod() { try { return Math.min(300, Math.max(30, +localStorage.getItem('dum-den') || 106)); } catch { return this.v || 106; } }, set hod(v) { this.v = v; try { localStorage.setItem('dum-den', v); } catch { } } };
 let HOD = Tempo.hod; export const nastavTempo = v => { HOD = Tempo.hod = v; };
 export function vytvorSvet(R) {
   const { C } = R, { scena, gi, slunce } = C, s = () => R.s, up = [];
