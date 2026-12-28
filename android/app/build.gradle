@@ -18,11 +18,11 @@ def heslo = System.getenv('PODPIS_HESLO')
 
 android {
     namespace 'cz.krovak1.zahrada'
-    compileSdk 35
+    compileSdk 36
     defaultConfig {
         applicationId 'cz.krovak1.zahrada'
         minSdk 26
-        targetSdk 35
+        targetSdk 36
         versionCode cisla[0] * 10000 + cisla[1] * 100 + cisla[2]
         versionName verze
     }
