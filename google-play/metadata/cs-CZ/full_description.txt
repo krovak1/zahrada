@@ -1,0 +1,12 @@
+RPG s otevřeným světem o dvou letech na samotě a ve vesnici za lesem.
+
+• Dům, chata s dílnou, záhony, pole s traktorem a včely
+• Vesnice s hospodou, kinem, školou a obchody
+• Přes 35 místních, kteří mají jméno, domov a denní režim
+• Úkoly, dovednosti, stavění a výroba
+• Český dabing
+• Funguje bez internetu, bez reklam a nákupů
+
+Kvůli 3D grafice potřebuje výkonnější telefon.
+
+Aplikace je zdarma, bez reklam a nákupů. Zdrojový kód: github.com/krovak1/zahrada
